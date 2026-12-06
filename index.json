@@ -496,16 +496,23 @@
     "response-collector": {
       "name": "Response Collector",
       "description": "Collects AI chat responses into a manuscript.",
-      "version": "2.0.7",
+      "version": "2.0.8",
       "minAppVersion": "1.2.2",
       "entry": "src/response-collector/index.html",
-      "size": 576651,
-      "sha256": "6d98eb1c161269d7fdbff14ac6eee8506c996f86945b16abfaa9aa0aeb883674",
-      "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/response-collector-v2.0.7/response-collector-2.0.7.bfpk",
-      "contentHash": "c2d16fa3a2f1302d4ca86da282dce1bbed4e057540347f82d766a0c83b9ec89d",
-      "releasedAt": "2026-10-09",
-      "notes": "Cookbook pipeline: fixed the same recipe-detection and markdown-formatting issues as the recipe-formatter-pro update, plus removed leftover debug logging from the structure-review step.",
+      "size": 586393,
+      "sha256": "3f80f93427820b9868e7e76fde9ddf8bcc075cbfa609df596de4aa2fdca90e4e",
+      "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/response-collector-v2.0.8/response-collector-2.0.8.bfpk",
+      "contentHash": "1a6c4da7f5c79dd92880f4ab0ea8b2d27ea1726fe4d0bb79c279a6159b8494bd",
+      "releasedAt": "2026-12-06",
+      "notes": "New Format Novel button: choose one of six novel themes. Chapters open without a drop cap, the first paragraph after every heading is a block paragraph, and the small-caps opening now covers only the first few whole words. New classic CONTENTS page (chapter labels, dotted leaders, page numbers). Draw Shape and Edit buttons hidden in the novel preview. EPUB and HTML export now match the preview: correct chapter names, the same CONTENTS page and the theme fonts.",
       "history": [
+        {
+          "version": "2.0.8",
+          "sha256": "3f80f93427820b9868e7e76fde9ddf8bcc075cbfa609df596de4aa2fdca90e4e",
+          "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/response-collector-v2.0.8/response-collector-2.0.8.bfpk",
+          "releasedAt": "2026-12-06",
+          "notes": "New Format Novel button: choose one of six novel themes. Chapters open without a drop cap, the first paragraph after every heading is a block paragraph, and the small-caps opening now covers only the first few whole words. New classic CONTENTS page (chapter labels, dotted leaders, page numbers). Draw Shape and Edit buttons hidden in the novel preview. EPUB and HTML export now match the preview: correct chapter names, the same CONTENTS page and the theme fonts."
+        },
         {
           "version": "2.0.7",
           "sha256": "6d98eb1c161269d7fdbff14ac6eee8506c996f86945b16abfaa9aa0aeb883674",
@@ -1149,6 +1156,6 @@
       }
     ]
   },
-  "generatedAt": "2026-11-10T10:53:33.911Z",
+  "generatedAt": "2026-12-06T08:53:49.588Z",
   "repo": "thokerunga123-wq/bookformatterpro-plugins"
 }

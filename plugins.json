@@ -351,9 +351,14 @@
       "name": "Response Collector",
       "entry": "src/response-collector/index.html",
       "description": "Collects AI chat responses into a manuscript.",
-      "version": "2.0.7",
+      "version": "2.0.8",
       "minAppVersion": "1.2.2",
       "changelog": [
+        {
+          "version": "2.0.8",
+          "date": "2026-12-06",
+          "notes": "New Format Novel button: choose one of six novel themes. Chapters open without a drop cap, the first paragraph after every heading is a block paragraph, and the small-caps opening now covers only the first few whole words. New classic CONTENTS page (chapter labels, dotted leaders, page numbers). Draw Shape and Edit buttons hidden in the novel preview. EPUB and HTML export now match the preview: correct chapter names, the same CONTENTS page and the theme fonts."
+        },
         {
           "version": "2.0.7",
           "date": "2026-10-09",
