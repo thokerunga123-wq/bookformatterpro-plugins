@@ -40,16 +40,23 @@
     "book-formatter-pro": {
       "name": "Book Formatter Pro",
       "description": "Formats manuscripts into print-ready books.",
-      "version": "1.1.9",
+      "version": "1.1.10",
       "minAppVersion": "1.0.0",
       "entry": "src/book-formatter-pro/sidepanel/sidepanel.html",
-      "size": 11514187,
-      "sha256": "a62ccd0406c20486c6148606bac1f35c4ac891e7465d892c147a69dadcabe03a",
-      "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/book-formatter-pro-v1.1.9/book-formatter-pro-1.1.9.bfpk",
-      "contentHash": "8f01c368af92788311b78e99a445a0fd0bdee928907845bf2c64024cfa225e1d",
-      "releasedAt": "2026-09-27",
-      "notes": "Tube2book now has three tabs: Main video, Sources and Book Writer. The open video, your saved source videos and the book writer each have their own place, so you no longer have to scroll past one to reach another. The Add button also works on YouTube Shorts and finds video cards more reliably across home, search, channel and Shorts pages.",
+      "size": 11561685,
+      "sha256": "99235f191f2562a26abf76e7323991d3b1bdcf4033c87d61c285b426808799a7",
+      "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/book-formatter-pro-v1.1.10/book-formatter-pro-1.1.10.bfpk",
+      "contentHash": "22291f354c19000f7c807b3e00a6435ebd198aaa18526666ad4962c944b61519",
+      "releasedAt": "2026-12-06",
+      "notes": "Shared engine for the Response Collector's new Format Novel button: novel template and themes, novel page layout, and EPUB/HTML export fixes (chapter names no longer run together, matching contents page, theme fonts packaged inside the EPUB, decorative title-page lines kept, leftover layout tags removed). Also includes pending page-engine and formatting updates.",
       "history": [
+        {
+          "version": "1.1.10",
+          "sha256": "99235f191f2562a26abf76e7323991d3b1bdcf4033c87d61c285b426808799a7",
+          "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/book-formatter-pro-v1.1.10/book-formatter-pro-1.1.10.bfpk",
+          "releasedAt": "2026-12-06",
+          "notes": "Shared engine for the Response Collector's new Format Novel button: novel template and themes, novel page layout, and EPUB/HTML export fixes (chapter names no longer run together, matching contents page, theme fonts packaged inside the EPUB, decorative title-page lines kept, leftover layout tags removed). Also includes pending page-engine and formatting updates."
+        },
         {
           "version": "1.1.9",
           "sha256": "a62ccd0406c20486c6148606bac1f35c4ac891e7465d892c147a69dadcabe03a",
@@ -1156,6 +1163,6 @@
       }
     ]
   },
-  "generatedAt": "2026-12-06T08:53:49.588Z",
+  "generatedAt": "2026-12-06T08:53:51.450Z",
   "repo": "thokerunga123-wq/bookformatterpro-plugins"
 }
