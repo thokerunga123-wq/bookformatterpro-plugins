@@ -1035,13 +1035,20 @@
   },
   "app": {
     "name": "BookFormatter Pro",
-    "version": "1.3.5",
-    "size": 17963233,
-    "sha256": "91434e3678f8a91ecf5ffed19a5ec40a18b872925eeeeb9b4c1b54177e0aacff",
-    "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/app-v1.3.5/BookFormatterPro-1.3.5-setup.exe",
+    "version": "1.3.6",
+    "size": 21397407,
+    "sha256": "cc5fea8cb6a16728527c9cbf9d6836c382c2e3bd5f594e5e9cf2b4095a296b0a",
+    "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/app-v1.3.6/BookFormatterPro-1.3.6-setup.exe",
     "releasedAt": "2026-12-06",
-    "notes": "App 1.3.5: includes the new Format Novel button in the Response Collector (six novel themes, no drop caps, block first paragraphs, classic CONTENTS page) and EPUB/HTML export that matches the preview (correct chapter names, matching contents page, theme fonts packaged inside the EPUB). Bundles Response Collector 2.0.8 and Book Formatter Pro 1.1.10.",
+    "notes": "App 1.3.6: Format Novel gains a Paragraph Style choice (Indented or Block), 1-inch side margins, a Chapter Design button (110 heading ornaments including artwork designs) and a Page Design button (110 full-page frames including artwork frames and watermarks). Bundles Response Collector 2.0.9.",
     "history": [
+      {
+        "version": "1.3.6",
+        "sha256": "cc5fea8cb6a16728527c9cbf9d6836c382c2e3bd5f594e5e9cf2b4095a296b0a",
+        "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/app-v1.3.6/BookFormatterPro-1.3.6-setup.exe",
+        "releasedAt": "2026-12-06",
+        "notes": "App 1.3.6: Format Novel gains a Paragraph Style choice (Indented or Block), 1-inch side margins, a Chapter Design button (110 heading ornaments including artwork designs) and a Page Design button (110 full-page frames including artwork frames and watermarks). Bundles Response Collector 2.0.9."
+      },
       {
         "version": "1.3.5",
         "sha256": "91434e3678f8a91ecf5ffed19a5ec40a18b872925eeeeb9b4c1b54177e0aacff",
@@ -1177,6 +1184,6 @@
       }
     ]
   },
-  "generatedAt": "2026-12-06T20:02:23.315Z",
+  "generatedAt": "2026-12-06T20:02:35.439Z",
   "repo": "thokerunga123-wq/bookformatterpro-plugins"
 }
