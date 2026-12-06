@@ -356,9 +356,14 @@
       "name": "Response Collector",
       "entry": "src/response-collector/index.html",
       "description": "Collects AI chat responses into a manuscript.",
-      "version": "2.0.8",
+      "version": "2.0.9",
       "minAppVersion": "1.2.2",
       "changelog": [
+        {
+          "version": "2.0.9",
+          "date": "2026-12-06",
+          "notes": "Format Novel: Paragraph Style choice (Indented or Block), 1-inch side margins, Chapter Design button with 110 heading ornaments (including 10 artwork designs), Page Design button with 110 full-page frames (including 10 artwork frames and watermarks), and a progress spinner while designs apply."
+        },
         {
           "version": "2.0.8",
           "date": "2026-12-06",
