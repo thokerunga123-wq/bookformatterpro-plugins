@@ -31,9 +31,14 @@
       "name": "Book Formatter Pro",
       "entry": "src/book-formatter-pro/sidepanel/sidepanel.html",
       "description": "Formats manuscripts into print-ready books.",
-      "version": "1.1.10",
+      "version": "1.1.11",
       "minAppVersion": "1.0.0",
       "changelog": [
+        {
+          "version": "1.1.11",
+          "date": "2026-12-07",
+          "notes": "Formatting keeps lists as lists: numbered lines (1. 2. 3.) keep their numbers, bullets stay bullets, items typed line by line in one paragraph are no longer merged into one run-on line, and italics/bold inside list items are kept. Applies to every book template."
+        },
         {
           "version": "1.1.10",
           "date": "2026-12-06",
