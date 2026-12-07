@@ -503,16 +503,23 @@
     "response-collector": {
       "name": "Response Collector",
       "description": "Collects AI chat responses into a manuscript.",
-      "version": "2.0.9",
+      "version": "2.0.10",
       "minAppVersion": "1.2.2",
       "entry": "src/response-collector/index.html",
-      "size": 4141806,
-      "sha256": "a13c0fb578a9016a98d95c90cf419783aae3537e71765cda9089d00afd68d4df",
-      "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/response-collector-v2.0.9/response-collector-2.0.9.bfpk",
-      "contentHash": "4e0ff1af613ec579e46c9bbf60eaef0785218ebf9f7e7628f7c1e65d8f4466d5",
-      "releasedAt": "2026-12-06",
-      "notes": "Format Novel: Paragraph Style choice (Indented or Block), 1-inch side margins, Chapter Design button with 110 heading ornaments (including 10 artwork designs), Page Design button with 110 full-page frames (including 10 artwork frames and watermarks), and a progress spinner while designs apply.",
+      "size": 11486740,
+      "sha256": "011fb46d25736c7b02b495444044cdc1af15c1258785289223fea5026f4eb675",
+      "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/response-collector-v2.0.10/response-collector-2.0.10.bfpk",
+      "contentHash": "d07cb62390b06047983c9f59d93e9af4f68e847e47e613b2d5fc491a52a94044",
+      "releasedAt": "2026-12-07",
+      "notes": "Format Novel: new Title Page Art button with 26 frames (6 artwork frames and 20 vector frames) that move the title, subtitle and author into the frame's open middle; less empty space above chapter artwork; the spinner now stays until the book has finished re-flowing, loading artwork and updating the contents page.",
       "history": [
+        {
+          "version": "2.0.10",
+          "sha256": "011fb46d25736c7b02b495444044cdc1af15c1258785289223fea5026f4eb675",
+          "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/response-collector-v2.0.10/response-collector-2.0.10.bfpk",
+          "releasedAt": "2026-12-07",
+          "notes": "Format Novel: new Title Page Art button with 26 frames (6 artwork frames and 20 vector frames) that move the title, subtitle and author into the frame's open middle; less empty space above chapter artwork; the spinner now stays until the book has finished re-flowing, loading artwork and updating the contents page."
+        },
         {
           "version": "2.0.9",
           "sha256": "a13c0fb578a9016a98d95c90cf419783aae3537e71765cda9089d00afd68d4df",
@@ -1184,6 +1191,6 @@
       }
     ]
   },
-  "generatedAt": "2026-12-06T20:02:35.439Z",
+  "generatedAt": "2026-12-07T11:59:52.940Z",
   "repo": "thokerunga123-wq/bookformatterpro-plugins"
 }
