@@ -1049,13 +1049,20 @@
   },
   "app": {
     "name": "BookFormatter Pro",
-    "version": "1.3.6",
-    "size": 21397407,
-    "sha256": "cc5fea8cb6a16728527c9cbf9d6836c382c2e3bd5f594e5e9cf2b4095a296b0a",
-    "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/app-v1.3.6/BookFormatterPro-1.3.6-setup.exe",
-    "releasedAt": "2026-12-06",
-    "notes": "App 1.3.6: Format Novel gains a Paragraph Style choice (Indented or Block), 1-inch side margins, a Chapter Design button (110 heading ornaments including artwork designs) and a Page Design button (110 full-page frames including artwork frames and watermarks). Bundles Response Collector 2.0.9.",
+    "version": "1.3.7",
+    "size": 28764084,
+    "sha256": "bdd39bff1ec2311304ff4c9e751ff04a1c35e127e955c8d1480fb7ff17f458e8",
+    "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/app-v1.3.7/BookFormatterPro-1.3.7-setup.exe",
+    "releasedAt": "2026-12-07",
+    "notes": "App 1.3.7: Format Novel gains a Title Page Art button (26 frames: 6 artwork and 20 vector designs, with the title moved into the frame's open middle), less space above chapter artwork, and a spinner that waits until all changes are applied. Formatting now keeps lists as lists (numbers, bullets and italics kept) in every template. Bundles Response Collector 2.0.10 and Book Formatter Pro 1.1.11.",
     "history": [
+      {
+        "version": "1.3.7",
+        "sha256": "bdd39bff1ec2311304ff4c9e751ff04a1c35e127e955c8d1480fb7ff17f458e8",
+        "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/app-v1.3.7/BookFormatterPro-1.3.7-setup.exe",
+        "releasedAt": "2026-12-07",
+        "notes": "App 1.3.7: Format Novel gains a Title Page Art button (26 frames: 6 artwork and 20 vector designs, with the title moved into the frame's open middle), less space above chapter artwork, and a spinner that waits until all changes are applied. Formatting now keeps lists as lists (numbers, bullets and italics kept) in every template. Bundles Response Collector 2.0.10 and Book Formatter Pro 1.1.11."
+      },
       {
         "version": "1.3.6",
         "sha256": "cc5fea8cb6a16728527c9cbf9d6836c382c2e3bd5f594e5e9cf2b4095a296b0a",
@@ -1198,6 +1205,6 @@
       }
     ]
   },
-  "generatedAt": "2026-12-07T12:00:15.994Z",
+  "generatedAt": "2026-12-07T12:00:23.955Z",
   "repo": "thokerunga123-wq/bookformatterpro-plugins"
 }
