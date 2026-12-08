@@ -410,16 +410,23 @@
     "outline-book-writer": {
       "name": "Outline Book Writer",
       "description": "Writes non-fiction books from an outline.",
-      "version": "1.1.5",
+      "version": "1.1.6",
       "minAppVersion": "1.0.0",
       "entry": "src/outline-book-writer/index.html",
-      "size": 169727,
-      "sha256": "75e2a52e2201c9fc1b334925e9a75b42e55a23a9dc1676fc1ce3e5a3d1eaa2b0",
-      "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/outline-book-writer-v1.1.5/outline-book-writer-1.1.5.bfpk",
-      "contentHash": "9877724d19899cafa20f561e89c85acb0aeaa26937a7f5e6b49be57f75204e36",
-      "releasedAt": "2026-11-10",
-      "notes": "Removed the 'Map & Cover' tab and all its buttons/prompts entirely -- back to the original two tabs, Generate Outline and Write Your Book.",
+      "size": 171872,
+      "sha256": "670d06c0defbf42042844daec662fd9d36554efc165c502c5b8f74735ab85f81",
+      "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/outline-book-writer-v1.1.6/outline-book-writer-1.1.6.bfpk",
+      "contentHash": "25d5c3eb38f921d754472167736233fac51488a08a5f0101aaf834b67687c0ee",
+      "releasedAt": "2026-12-08",
+      "notes": "Beam only marks a section as sent when the prompt really reached the clipboard, and says so when it did not. New Clear Outline button clears just the outline. Your outline and the author, reader and topic fields now save as you type and come back after a reload. The outline parser accepts more chapter heading styles and removes quotes around titles.",
       "history": [
+        {
+          "version": "1.1.6",
+          "sha256": "670d06c0defbf42042844daec662fd9d36554efc165c502c5b8f74735ab85f81",
+          "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/outline-book-writer-v1.1.6/outline-book-writer-1.1.6.bfpk",
+          "releasedAt": "2026-12-08",
+          "notes": "Beam only marks a section as sent when the prompt really reached the clipboard, and says so when it did not. New Clear Outline button clears just the outline. Your outline and the author, reader and topic fields now save as you type and come back after a reload. The outline parser accepts more chapter heading styles and removes quotes around titles."
+        },
         {
           "version": "1.1.5",
           "sha256": "75e2a52e2201c9fc1b334925e9a75b42e55a23a9dc1676fc1ce3e5a3d1eaa2b0",
@@ -1219,6 +1226,6 @@
       }
     ]
   },
-  "generatedAt": "2026-12-08T10:01:34.896Z",
+  "generatedAt": "2026-12-08T10:01:35.290Z",
   "repo": "thokerunga123-wq/bookformatterpro-plugins"
 }

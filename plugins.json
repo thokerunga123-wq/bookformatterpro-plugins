@@ -291,9 +291,14 @@
       "name": "Outline Book Writer",
       "entry": "src/outline-book-writer/index.html",
       "description": "Writes non-fiction books from an outline.",
-      "version": "1.1.5",
+      "version": "1.1.6",
       "minAppVersion": "1.0.0",
       "changelog": [
+        {
+          "version": "1.1.6",
+          "date": "2026-12-08",
+          "notes": "Beam only marks a section as sent when the prompt really reached the clipboard, and says so when it did not. New Clear Outline button clears just the outline. Your outline and the author, reader and topic fields now save as you type and come back after a reload. The outline parser accepts more chapter heading styles and removes quotes around titles."
+        },
         {
           "version": "1.1.5",
           "date": "2026-11-10",
