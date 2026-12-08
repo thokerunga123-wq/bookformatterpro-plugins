@@ -336,9 +336,14 @@
       "name": "Fiction Writer",
       "entry": "src/fiction-writer/index.html",
       "description": "Writes fiction chapter by chapter.",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "minAppVersion": "1.0.0",
       "changelog": [
+        {
+          "version": "1.1.2",
+          "date": "2026-12-08",
+          "notes": "Simpler Cover Prompts tab: one button builds a complete cover prompt from the title, genre and Story Bible, with three optional choices (vibe, who is on the cover, must-have element) and the cover audit moved under Advanced. Work now saves while you type and is restored after a reload, the outline parser accepts more chapter heading styles, and continuation prompts keep paragraph breaks."
+        },
         {
           "version": "1.1.1",
           "date": "2026-09-20",

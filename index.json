@@ -474,16 +474,23 @@
     "fiction-writer": {
       "name": "Fiction Writer",
       "description": "Writes fiction chapter by chapter.",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "minAppVersion": "1.0.0",
       "entry": "src/fiction-writer/index.html",
-      "size": 145712,
-      "sha256": "186c1b449a0973539fff6399c1ad6b5e927d1d57051c76f949bae37cb82c2f21",
-      "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/fiction-writer-v1.1.1/fiction-writer-1.1.1.bfpk",
-      "contentHash": "da9aa9717da1bcc3303b131d7c7ee893ccab84b296582992a032433a25e8b382",
-      "releasedAt": "2026-09-20",
-      "notes": "Series and M/M support in every prompt, setting-neutral wording, locked story direction on every chapter, chapter length setting, paste written chapters so the next one continues from them, Copy prompt buttons, progress strip with Beam next, sturdier outline parsing, and a cleaner layout.",
+      "size": 150002,
+      "sha256": "ac5da5cf56f7adb8c105d53e572aa0828d741cd5ed24a1cc84017848d311f722",
+      "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/fiction-writer-v1.1.2/fiction-writer-1.1.2.bfpk",
+      "contentHash": "607cdd63d5a476237093b2c5be6590dc0609c99633c0f3928f27b2984f4215a7",
+      "releasedAt": "2026-12-08",
+      "notes": "Simpler Cover Prompts tab: one button builds a complete cover prompt from the title, genre and Story Bible, with three optional choices (vibe, who is on the cover, must-have element) and the cover audit moved under Advanced. Work now saves while you type and is restored after a reload, the outline parser accepts more chapter heading styles, and continuation prompts keep paragraph breaks.",
       "history": [
+        {
+          "version": "1.1.2",
+          "sha256": "ac5da5cf56f7adb8c105d53e572aa0828d741cd5ed24a1cc84017848d311f722",
+          "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/fiction-writer-v1.1.2/fiction-writer-1.1.2.bfpk",
+          "releasedAt": "2026-12-08",
+          "notes": "Simpler Cover Prompts tab: one button builds a complete cover prompt from the title, genre and Story Bible, with three optional choices (vibe, who is on the cover, must-have element) and the cover audit moved under Advanced. Work now saves while you type and is restored after a reload, the outline parser accepts more chapter heading styles, and continuation prompts keep paragraph breaks."
+        },
         {
           "version": "1.1.1",
           "sha256": "186c1b449a0973539fff6399c1ad6b5e927d1d57051c76f949bae37cb82c2f21",
@@ -1212,6 +1219,6 @@
       }
     ]
   },
-  "generatedAt": "2026-12-08T10:01:34.109Z",
+  "generatedAt": "2026-12-08T10:01:34.896Z",
   "repo": "thokerunga123-wq/bookformatterpro-plugins"
 }
