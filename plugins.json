@@ -361,9 +361,14 @@
       "name": "Response Collector",
       "entry": "src/response-collector/index.html",
       "description": "Collects AI chat responses into a manuscript.",
-      "version": "2.0.10",
+      "version": "2.0.11",
       "minAppVersion": "1.2.2",
       "changelog": [
+        {
+          "version": "2.0.11",
+          "date": "2026-12-08",
+          "notes": "Format Novel: images now appear in the exported PDF (the Travel Guide PDF too). The Insert Page Numbers panel now matches the designed format pipeline: number styles and positions, roman numerals for the front matter, no numbers on the title and copyright pages, contents page numbers that match, and a default number size of 55%."
+        },
         {
           "version": "2.0.10",
           "date": "2026-12-07",

@@ -510,16 +510,23 @@
     "response-collector": {
       "name": "Response Collector",
       "description": "Collects AI chat responses into a manuscript.",
-      "version": "2.0.10",
+      "version": "2.0.11",
       "minAppVersion": "1.2.2",
       "entry": "src/response-collector/index.html",
-      "size": 11486740,
-      "sha256": "011fb46d25736c7b02b495444044cdc1af15c1258785289223fea5026f4eb675",
-      "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/response-collector-v2.0.10/response-collector-2.0.10.bfpk",
-      "contentHash": "d07cb62390b06047983c9f59d93e9af4f68e847e47e613b2d5fc491a52a94044",
-      "releasedAt": "2026-12-07",
-      "notes": "Format Novel: new Title Page Art button with 26 frames (6 artwork frames and 20 vector frames) that move the title, subtitle and author into the frame's open middle; less empty space above chapter artwork; the spinner now stays until the book has finished re-flowing, loading artwork and updating the contents page.",
+      "size": 11488301,
+      "sha256": "e43bcf943a400c35640a88c5d108aaad465d9d23c75bf4601ad70a17029c9f92",
+      "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/response-collector-v2.0.11/response-collector-2.0.11.bfpk",
+      "contentHash": "ff32dbb9b590b05f3e640ce2be444e143468ab609c9afc6bf7e9a1ac369f200a",
+      "releasedAt": "2026-12-08",
+      "notes": "Format Novel: images now appear in the exported PDF (the Travel Guide PDF too). The Insert Page Numbers panel now matches the designed format pipeline: number styles and positions, roman numerals for the front matter, no numbers on the title and copyright pages, contents page numbers that match, and a default number size of 55%.",
       "history": [
+        {
+          "version": "2.0.11",
+          "sha256": "e43bcf943a400c35640a88c5d108aaad465d9d23c75bf4601ad70a17029c9f92",
+          "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/response-collector-v2.0.11/response-collector-2.0.11.bfpk",
+          "releasedAt": "2026-12-08",
+          "notes": "Format Novel: images now appear in the exported PDF (the Travel Guide PDF too). The Insert Page Numbers panel now matches the designed format pipeline: number styles and positions, roman numerals for the front matter, no numbers on the title and copyright pages, contents page numbers that match, and a default number size of 55%."
+        },
         {
           "version": "2.0.10",
           "sha256": "011fb46d25736c7b02b495444044cdc1af15c1258785289223fea5026f4eb675",
@@ -1205,6 +1212,6 @@
       }
     ]
   },
-  "generatedAt": "2026-12-07T12:00:23.955Z",
+  "generatedAt": "2026-12-08T10:01:34.109Z",
   "repo": "thokerunga123-wq/bookformatterpro-plugins"
 }
