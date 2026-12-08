@@ -1077,13 +1077,20 @@
   },
   "app": {
     "name": "BookFormatter Pro",
-    "version": "1.3.7",
-    "size": 28764084,
-    "sha256": "bdd39bff1ec2311304ff4c9e751ff04a1c35e127e955c8d1480fb7ff17f458e8",
-    "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/app-v1.3.7/BookFormatterPro-1.3.7-setup.exe",
-    "releasedAt": "2026-12-07",
-    "notes": "App 1.3.7: Format Novel gains a Title Page Art button (26 frames: 6 artwork and 20 vector designs, with the title moved into the frame's open middle), less space above chapter artwork, and a spinner that waits until all changes are applied. Formatting now keeps lists as lists (numbers, bullets and italics kept) in every template. Bundles Response Collector 2.0.10 and Book Formatter Pro 1.1.11.",
+    "version": "1.3.8",
+    "size": 29094945,
+    "sha256": "363fe5cd6ac1e89a48377b1fcf6d97de0c36204593fdbd0524f5207f73c54735",
+    "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/app-v1.3.8/BookFormatterPro-1.3.8-setup.exe",
+    "releasedAt": "2026-12-08",
+    "notes": "App 1.3.8: Format Novel PDFs now include images, and Insert Page Numbers works like the designed format pipeline (55% default size). Fiction Writer has a simpler one-step Cover Prompts tab and saves as you type. Book Writer copies prompts reliably and gains Clear Outline. Book Cover Pro gains 12 cover types, exact KDP margin numbers in every prompt and KDP-accurate barcode, spine and safe-area guides. Bundles Response Collector 2.0.11, Fiction Writer 1.1.2, Book Writer 1.1.6 and Book Cover Pro 1.2.0.",
     "history": [
+      {
+        "version": "1.3.8",
+        "sha256": "363fe5cd6ac1e89a48377b1fcf6d97de0c36204593fdbd0524f5207f73c54735",
+        "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/app-v1.3.8/BookFormatterPro-1.3.8-setup.exe",
+        "releasedAt": "2026-12-08",
+        "notes": "App 1.3.8: Format Novel PDFs now include images, and Insert Page Numbers works like the designed format pipeline (55% default size). Fiction Writer has a simpler one-step Cover Prompts tab and saves as you type. Book Writer copies prompts reliably and gains Clear Outline. Book Cover Pro gains 12 cover types, exact KDP margin numbers in every prompt and KDP-accurate barcode, spine and safe-area guides. Bundles Response Collector 2.0.11, Fiction Writer 1.1.2, Book Writer 1.1.6 and Book Cover Pro 1.2.0."
+      },
       {
         "version": "1.3.7",
         "sha256": "bdd39bff1ec2311304ff4c9e751ff04a1c35e127e955c8d1480fb7ff17f458e8",
@@ -1233,6 +1240,6 @@
       }
     ]
   },
-  "generatedAt": "2026-12-08T10:01:35.603Z",
+  "generatedAt": "2026-12-08T10:05:39.607Z",
   "repo": "thokerunga123-wq/bookformatterpro-plugins"
 }
