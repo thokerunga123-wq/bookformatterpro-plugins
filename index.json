@@ -1077,13 +1077,20 @@
   },
   "app": {
     "name": "BookFormatter Pro",
-    "version": "1.3.8",
-    "size": 29094945,
-    "sha256": "363fe5cd6ac1e89a48377b1fcf6d97de0c36204593fdbd0524f5207f73c54735",
-    "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/app-v1.3.8/BookFormatterPro-1.3.8-setup.exe",
+    "version": "1.3.9",
+    "size": 29111802,
+    "sha256": "1af53aff49afaf8b20aefd5fe03a011c038a5b2c330f72f31e80c9019ba0ca1e",
+    "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/app-v1.3.9/BookFormatterPro-1.3.9-setup.exe",
     "releasedAt": "2026-12-08",
-    "notes": "App 1.3.8: Format Novel PDFs now include images, and Insert Page Numbers works like the designed format pipeline (55% default size). Fiction Writer has a simpler one-step Cover Prompts tab and saves as you type. Book Writer copies prompts reliably and gains Clear Outline. Book Cover Pro gains 12 cover types, exact KDP margin numbers in every prompt and KDP-accurate barcode, spine and safe-area guides. Bundles Response Collector 2.0.11, Fiction Writer 1.1.2, Book Writer 1.1.6 and Book Cover Pro 1.2.0.",
+    "notes": "App 1.3.9: one-click updates. Click Update Now, allow Windows permission, and the app closes, installs the update and reopens by itself, then confirms with an Update Complete message. Downloads no longer fail on slow connections, a corrupted download is never installed, and declining the Windows permission keeps the app open so you can try again.",
     "history": [
+      {
+        "version": "1.3.9",
+        "sha256": "1af53aff49afaf8b20aefd5fe03a011c038a5b2c330f72f31e80c9019ba0ca1e",
+        "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/app-v1.3.9/BookFormatterPro-1.3.9-setup.exe",
+        "releasedAt": "2026-12-08",
+        "notes": "App 1.3.9: one-click updates. Click Update Now, allow Windows permission, and the app closes, installs the update and reopens by itself, then confirms with an Update Complete message. Downloads no longer fail on slow connections, a corrupted download is never installed, and declining the Windows permission keeps the app open so you can try again."
+      },
       {
         "version": "1.3.8",
         "sha256": "363fe5cd6ac1e89a48377b1fcf6d97de0c36204593fdbd0524f5207f73c54735",
@@ -1240,6 +1247,6 @@
       }
     ]
   },
-  "generatedAt": "2026-12-08T10:05:39.607Z",
+  "generatedAt": "2026-12-08T11:03:44.503Z",
   "repo": "thokerunga123-wq/bookformatterpro-plugins"
 }
