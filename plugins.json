@@ -106,9 +106,14 @@
       "name": "Book Cover Pro",
       "entry": "src/book-cover/index.html",
       "description": "AI cover and mockup tools and the full-wrap KDP cover creator.",
-      "version": "1.1.6",
+      "version": "1.2.0",
       "minAppVersion": "1.0.0",
       "changelog": [
+        {
+          "version": "1.2.0",
+          "date": "2026-12-08",
+          "notes": "New Cover Type setting: 12 layout types (Auto gives a different one on every Send Front), so covers no longer all look alike. Every front and back prompt now carries exact margin numbers (inches, percentages and pixels) and the KDP barcode box. KDP-accurate guides: 2 x 1.2 in barcode box 0.25 in from the spine and bottom, cream and color paper spine widths, separate safe areas for the front and back. Fixes: Send Back works before Send Front, Page Setup shows the real trim size, Reset updates the full-wrap spread."
+        },
         {
           "version": "1.1.6",
           "date": "2026-10-15",

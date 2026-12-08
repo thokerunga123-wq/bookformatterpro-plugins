@@ -146,16 +146,23 @@
     "book-cover": {
       "name": "Book Cover Pro",
       "description": "AI cover and mockup tools and the full-wrap KDP cover creator.",
-      "version": "1.1.6",
+      "version": "1.2.0",
       "minAppVersion": "1.0.0",
       "entry": "src/book-cover/index.html",
-      "size": 229167,
-      "sha256": "0688a117aa6729f5fb73ac260127eba774e842d847dca38769a72647afbdd0c4",
-      "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/book-cover-v1.1.6/book-cover-1.1.6.bfpk",
-      "contentHash": "eece424a293b75d7e90edffb1b8cdad0544797f751de2a28ccd7f3e307834b75",
-      "releasedAt": "2026-10-15",
-      "notes": "Fixed the plugin freezing right after clicking Reset. A single Reset click was firing off roughly 16 separate chrome.storage.local.set() calls nearly simultaneously (one per field, plus the Full-Wrap engine redundantly clearing and rebuilding its canvas three separate times for the front/back/spine images) -- the fields visibly cleared instantly, but the plugin then sat waiting through that storage-write pile-up. All of those writes are now batched into a couple of combined calls instead.",
+      "size": 235868,
+      "sha256": "ebdcb19b9ce2d33f5b39d4dfcf8fb36e3221d22626bd4b3cc11c0aefc0628dc4",
+      "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/book-cover-v1.2.0/book-cover-1.2.0.bfpk",
+      "contentHash": "f489d0a0e6085e3fc19fff874e4cd7cfe070d7fad1c0ae5adf62bcf76e80cdc5",
+      "releasedAt": "2026-12-08",
+      "notes": "New Cover Type setting: 12 layout types (Auto gives a different one on every Send Front), so covers no longer all look alike. Every front and back prompt now carries exact margin numbers (inches, percentages and pixels) and the KDP barcode box. KDP-accurate guides: 2 x 1.2 in barcode box 0.25 in from the spine and bottom, cream and color paper spine widths, separate safe areas for the front and back. Fixes: Send Back works before Send Front, Page Setup shows the real trim size, Reset updates the full-wrap spread.",
       "history": [
+        {
+          "version": "1.2.0",
+          "sha256": "ebdcb19b9ce2d33f5b39d4dfcf8fb36e3221d22626bd4b3cc11c0aefc0628dc4",
+          "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/book-cover-v1.2.0/book-cover-1.2.0.bfpk",
+          "releasedAt": "2026-12-08",
+          "notes": "New Cover Type setting: 12 layout types (Auto gives a different one on every Send Front), so covers no longer all look alike. Every front and back prompt now carries exact margin numbers (inches, percentages and pixels) and the KDP barcode box. KDP-accurate guides: 2 x 1.2 in barcode box 0.25 in from the spine and bottom, cream and color paper spine widths, separate safe areas for the front and back. Fixes: Send Back works before Send Front, Page Setup shows the real trim size, Reset updates the full-wrap spread."
+        },
         {
           "version": "1.1.6",
           "sha256": "0688a117aa6729f5fb73ac260127eba774e842d847dca38769a72647afbdd0c4",
@@ -1226,6 +1233,6 @@
       }
     ]
   },
-  "generatedAt": "2026-12-08T10:01:35.290Z",
+  "generatedAt": "2026-12-08T10:01:35.603Z",
   "repo": "thokerunga123-wq/bookformatterpro-plugins"
 }
