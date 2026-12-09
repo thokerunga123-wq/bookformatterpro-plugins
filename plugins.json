@@ -346,9 +346,14 @@
       "name": "Fiction Writer",
       "entry": "src/fiction-writer/index.html",
       "description": "Writes fiction chapter by chapter.",
-      "version": "1.1.3",
+      "version": "1.1.4",
       "minAppVersion": "1.0.0",
       "changelog": [
+        {
+          "version": "1.1.4",
+          "date": "2026-12-09",
+          "notes": "Cover Prompts: Beam Cover Prompt now has your AI write one complete front cover prompt for an image generator. Every cover field has 100+ options (vibe, must-have, camera, text layout, lettering, title treatment). Shuffle fills every field with a fresh set that suits the book's genre and mood. Larger, better-placed typography. Each book gets its own cast of characters."
+        },
         {
           "version": "1.1.3",
           "date": "2026-12-09",
