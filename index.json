@@ -559,16 +559,23 @@
     "response-collector": {
       "name": "Response Collector",
       "description": "Collects AI chat responses into a manuscript.",
-      "version": "2.0.12",
+      "version": "2.0.13",
       "minAppVersion": "1.2.2",
       "entry": "src/response-collector/index.html",
-      "size": 11491088,
-      "sha256": "81ffef8a1ce0d12a3fe06392a07b9f171db7e2db2891322b90ec58a3faf58b64",
-      "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/response-collector-v2.0.12/response-collector-2.0.12.bfpk",
-      "contentHash": "6f3d1b80a7458a64b3a803c80db45002a61b0aa642417c802e8e93f07f45cb58",
+      "size": 11498427,
+      "sha256": "e53392615f27da1df86840e19e8f41da9a1b388e21260d67c726866d6198e1d6",
+      "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/response-collector-v2.0.13/response-collector-2.0.13.bfpk",
+      "contentHash": "0d062b7aafc121c7f0620581ef2e890c81628e54ce069e3dd91792cbb55ede73",
       "releasedAt": "2026-12-09",
-      "notes": "Designed Format: 11 new Nonfiction Guide templates in their own group at the top of the template picker (62 templates in all). Each has its own chapter label, title, section headings, coloured tables, numbered steps, bullets, tinted Background boxes and matching page-number style. Needs Book Formatter Pro 1.1.12.",
+      "notes": "Designed Format: KDP-ready Margins and Paper Size, Update TOC fixes, easier Text Size panel (All text, preview highlight, hold -/+), table of contents title styles, Margin Guide and Bleed Guide moved under Page Setup, Page Breaks and Edit buttons hidden.",
       "history": [
+        {
+          "version": "2.0.13",
+          "sha256": "e53392615f27da1df86840e19e8f41da9a1b388e21260d67c726866d6198e1d6",
+          "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/response-collector-v2.0.13/response-collector-2.0.13.bfpk",
+          "releasedAt": "2026-12-09",
+          "notes": "Designed Format: KDP-ready Margins and Paper Size, Update TOC fixes, easier Text Size panel (All text, preview highlight, hold -/+), table of contents title styles, Margin Guide and Bleed Guide moved under Page Setup, Page Breaks and Edit buttons hidden."
+        },
         {
           "version": "2.0.12",
           "sha256": "81ffef8a1ce0d12a3fe06392a07b9f171db7e2db2891322b90ec58a3faf58b64",
@@ -1282,6 +1289,6 @@
       }
     ]
   },
-  "generatedAt": "2026-12-09T23:12:43.070Z",
+  "generatedAt": "2026-12-09T23:12:47.286Z",
   "repo": "thokerunga123-wq/bookformatterpro-plugins"
 }

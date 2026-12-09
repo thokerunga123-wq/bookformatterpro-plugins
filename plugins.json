@@ -396,9 +396,14 @@
       "name": "Response Collector",
       "entry": "src/response-collector/index.html",
       "description": "Collects AI chat responses into a manuscript.",
-      "version": "2.0.12",
+      "version": "2.0.13",
       "minAppVersion": "1.2.2",
       "changelog": [
+        {
+          "version": "2.0.13",
+          "date": "2026-12-09",
+          "notes": "Designed Format: KDP-ready Margins and Paper Size, Update TOC fixes, easier Text Size panel (All text, preview highlight, hold -/+), table of contents title styles, Margin Guide and Bleed Guide moved under Page Setup, Page Breaks and Edit buttons hidden."
+        },
         {
           "version": "2.0.12",
           "date": "2026-12-09",
