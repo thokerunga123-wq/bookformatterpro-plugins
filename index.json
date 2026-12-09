@@ -552,16 +552,23 @@
     "response-collector": {
       "name": "Response Collector",
       "description": "Collects AI chat responses into a manuscript.",
-      "version": "2.0.11",
+      "version": "2.0.12",
       "minAppVersion": "1.2.2",
       "entry": "src/response-collector/index.html",
-      "size": 11488301,
-      "sha256": "e43bcf943a400c35640a88c5d108aaad465d9d23c75bf4601ad70a17029c9f92",
-      "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/response-collector-v2.0.11/response-collector-2.0.11.bfpk",
-      "contentHash": "ff32dbb9b590b05f3e640ce2be444e143468ab609c9afc6bf7e9a1ac369f200a",
-      "releasedAt": "2026-12-08",
-      "notes": "Format Novel: images now appear in the exported PDF (the Travel Guide PDF too). The Insert Page Numbers panel now matches the designed format pipeline: number styles and positions, roman numerals for the front matter, no numbers on the title and copyright pages, contents page numbers that match, and a default number size of 55%.",
+      "size": 11491088,
+      "sha256": "81ffef8a1ce0d12a3fe06392a07b9f171db7e2db2891322b90ec58a3faf58b64",
+      "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/response-collector-v2.0.12/response-collector-2.0.12.bfpk",
+      "contentHash": "6f3d1b80a7458a64b3a803c80db45002a61b0aa642417c802e8e93f07f45cb58",
+      "releasedAt": "2026-12-09",
+      "notes": "Designed Format: 11 new Nonfiction Guide templates in their own group at the top of the template picker (62 templates in all). Each has its own chapter label, title, section headings, coloured tables, numbered steps, bullets, tinted Background boxes and matching page-number style. Needs Book Formatter Pro 1.1.12.",
       "history": [
+        {
+          "version": "2.0.12",
+          "sha256": "81ffef8a1ce0d12a3fe06392a07b9f171db7e2db2891322b90ec58a3faf58b64",
+          "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/response-collector-v2.0.12/response-collector-2.0.12.bfpk",
+          "releasedAt": "2026-12-09",
+          "notes": "Designed Format: 11 new Nonfiction Guide templates in their own group at the top of the template picker (62 templates in all). Each has its own chapter label, title, section headings, coloured tables, numbered steps, bullets, tinted Background boxes and matching page-number style. Needs Book Formatter Pro 1.1.12."
+        },
         {
           "version": "2.0.11",
           "sha256": "e43bcf943a400c35640a88c5d108aaad465d9d23c75bf4601ad70a17029c9f92",
@@ -1268,6 +1275,6 @@
       }
     ]
   },
-  "generatedAt": "2026-12-09T21:07:07.968Z",
+  "generatedAt": "2026-12-09T21:07:09.597Z",
   "repo": "thokerunga123-wq/bookformatterpro-plugins"
 }

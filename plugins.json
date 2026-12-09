@@ -391,9 +391,14 @@
       "name": "Response Collector",
       "entry": "src/response-collector/index.html",
       "description": "Collects AI chat responses into a manuscript.",
-      "version": "2.0.11",
+      "version": "2.0.12",
       "minAppVersion": "1.2.2",
       "changelog": [
+        {
+          "version": "2.0.12",
+          "date": "2026-12-09",
+          "notes": "Designed Format: 11 new Nonfiction Guide templates in their own group at the top of the template picker (62 templates in all). Each has its own chapter label, title, section headings, coloured tables, numbered steps, bullets, tinted Background boxes and matching page-number style. Needs Book Formatter Pro 1.1.12."
+        },
         {
           "version": "2.0.11",
           "date": "2026-12-08",
