@@ -31,9 +31,14 @@
       "name": "Book Formatter Pro",
       "entry": "src/book-formatter-pro/sidepanel/sidepanel.html",
       "description": "Formats manuscripts into print-ready books.",
-      "version": "1.1.12",
+      "version": "1.1.13",
       "minAppVersion": "1.0.0",
       "changelog": [
+        {
+          "version": "1.1.13",
+          "date": "2026-12-09",
+          "notes": "Designed Format: Amazon KDP page setup (KDP trim sizes with/without bleed, KDP margin minimums, optional mirror margins, bleed on the outside edge, title and copyright pages kept even), Introduction/Conclusion use the chapter label, Text Size fixes, Roman numeral support in the table of contents."
+        },
         {
           "version": "1.1.12",
           "date": "2026-12-09",

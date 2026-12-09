@@ -40,16 +40,23 @@
     "book-formatter-pro": {
       "name": "Book Formatter Pro",
       "description": "Formats manuscripts into print-ready books.",
-      "version": "1.1.12",
+      "version": "1.1.13",
       "minAppVersion": "1.0.0",
       "entry": "src/book-formatter-pro/sidepanel/sidepanel.html",
-      "size": 13305089,
-      "sha256": "95ce893e562bf6ec9c2bf1a3709209731e44e9aac872945c06f79efc91963196",
-      "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/book-formatter-pro-v1.1.12/book-formatter-pro-1.1.12.bfpk",
-      "contentHash": "783018e25c1cf36e120ad88ed5e4e5999efd268ef622f5e9286e7138f8d91acc",
+      "size": 13318019,
+      "sha256": "76a9d0679bce0562a7ae01b8f9238fd485298b9f2aaefc4edd84033889b6f2de",
+      "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/book-formatter-pro-v1.1.13/book-formatter-pro-1.1.13.bfpk",
+      "contentHash": "f16d1b43606040d0d7315ce5c0526d6f19e28f2a112045421df9e610a6dea5d2",
       "releasedAt": "2026-12-09",
-      "notes": "Shared engine for the Response Collector's 11 new Nonfiction Guide templates (parenting, finance, fitness, food, faith, travel, business, self-help, gardening, simple living, relationships), with their fonts built in so they show offline and in exports. Five new page-number styles: Solid Box, Tinted Box, Box Outline, Dashes and Dots.",
+      "notes": "Designed Format: Amazon KDP page setup (KDP trim sizes with/without bleed, KDP margin minimums, optional mirror margins, bleed on the outside edge, title and copyright pages kept even), Introduction/Conclusion use the chapter label, Text Size fixes, Roman numeral support in the table of contents.",
       "history": [
+        {
+          "version": "1.1.13",
+          "sha256": "76a9d0679bce0562a7ae01b8f9238fd485298b9f2aaefc4edd84033889b6f2de",
+          "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/book-formatter-pro-v1.1.13/book-formatter-pro-1.1.13.bfpk",
+          "releasedAt": "2026-12-09",
+          "notes": "Designed Format: Amazon KDP page setup (KDP trim sizes with/without bleed, KDP margin minimums, optional mirror margins, bleed on the outside edge, title and copyright pages kept even), Introduction/Conclusion use the chapter label, Text Size fixes, Roman numeral support in the table of contents."
+        },
         {
           "version": "1.1.12",
           "sha256": "95ce893e562bf6ec9c2bf1a3709209731e44e9aac872945c06f79efc91963196",
@@ -1275,6 +1282,6 @@
       }
     ]
   },
-  "generatedAt": "2026-12-09T21:07:09.597Z",
+  "generatedAt": "2026-12-09T23:12:43.070Z",
   "repo": "thokerunga123-wq/bookformatterpro-plugins"
 }
