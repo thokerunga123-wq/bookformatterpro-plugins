@@ -31,9 +31,14 @@
       "name": "Book Formatter Pro",
       "entry": "src/book-formatter-pro/sidepanel/sidepanel.html",
       "description": "Formats manuscripts into print-ready books.",
-      "version": "1.1.11",
+      "version": "1.1.12",
       "minAppVersion": "1.0.0",
       "changelog": [
+        {
+          "version": "1.1.12",
+          "date": "2026-12-09",
+          "notes": "Shared engine for the Response Collector's 11 new Nonfiction Guide templates (parenting, finance, fitness, food, faith, travel, business, self-help, gardening, simple living, relationships), with their fonts built in so they show offline and in exports. Five new page-number styles: Solid Box, Tinted Box, Box Outline, Dashes and Dots."
+        },
         {
           "version": "1.1.11",
           "date": "2026-12-07",

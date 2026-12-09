@@ -40,16 +40,23 @@
     "book-formatter-pro": {
       "name": "Book Formatter Pro",
       "description": "Formats manuscripts into print-ready books.",
-      "version": "1.1.11",
+      "version": "1.1.12",
       "minAppVersion": "1.0.0",
       "entry": "src/book-formatter-pro/sidepanel/sidepanel.html",
-      "size": 11566945,
-      "sha256": "a53b1859f20c2ba47aa53b5315ae8f7a8dd3d9c0b435e9586437433661ff30a4",
-      "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/book-formatter-pro-v1.1.11/book-formatter-pro-1.1.11.bfpk",
-      "contentHash": "48695b81f08c2015406bd1dd3992277dc57568b314236d251920f4248bddf8ee",
-      "releasedAt": "2026-12-07",
-      "notes": "Formatting keeps lists as lists: numbered lines (1. 2. 3.) keep their numbers, bullets stay bullets, items typed line by line in one paragraph are no longer merged into one run-on line, and italics/bold inside list items are kept. Applies to every book template.",
+      "size": 13305089,
+      "sha256": "95ce893e562bf6ec9c2bf1a3709209731e44e9aac872945c06f79efc91963196",
+      "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/book-formatter-pro-v1.1.12/book-formatter-pro-1.1.12.bfpk",
+      "contentHash": "783018e25c1cf36e120ad88ed5e4e5999efd268ef622f5e9286e7138f8d91acc",
+      "releasedAt": "2026-12-09",
+      "notes": "Shared engine for the Response Collector's 11 new Nonfiction Guide templates (parenting, finance, fitness, food, faith, travel, business, self-help, gardening, simple living, relationships), with their fonts built in so they show offline and in exports. Five new page-number styles: Solid Box, Tinted Box, Box Outline, Dashes and Dots.",
       "history": [
+        {
+          "version": "1.1.12",
+          "sha256": "95ce893e562bf6ec9c2bf1a3709209731e44e9aac872945c06f79efc91963196",
+          "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/book-formatter-pro-v1.1.12/book-formatter-pro-1.1.12.bfpk",
+          "releasedAt": "2026-12-09",
+          "notes": "Shared engine for the Response Collector's 11 new Nonfiction Guide templates (parenting, finance, fitness, food, faith, travel, business, self-help, gardening, simple living, relationships), with their fonts built in so they show offline and in exports. Five new page-number styles: Solid Box, Tinted Box, Box Outline, Dashes and Dots."
+        },
         {
           "version": "1.1.11",
           "sha256": "a53b1859f20c2ba47aa53b5315ae8f7a8dd3d9c0b435e9586437433661ff30a4",
@@ -1261,6 +1268,6 @@
       }
     ]
   },
-  "generatedAt": "2026-12-09T16:52:16.059Z",
+  "generatedAt": "2026-12-09T21:07:07.968Z",
   "repo": "thokerunga123-wq/bookformatterpro-plugins"
 }
