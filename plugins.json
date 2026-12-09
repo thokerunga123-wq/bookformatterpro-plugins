@@ -346,9 +346,14 @@
       "name": "Fiction Writer",
       "entry": "src/fiction-writer/index.html",
       "description": "Writes fiction chapter by chapter.",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "minAppVersion": "1.0.0",
       "changelog": [
+        {
+          "version": "1.1.3",
+          "date": "2026-12-09",
+          "notes": "Fiction Writer 1.1.3: Phase 2 is now Beam Table of Contents. Its prompt asks the AI for the book's table of contents only (Prologue, every numbered chapter title, Epilogue) in the exact format Parse Outline reads. Chapter prompts for title-only chapters now plan each chapter from its title and its place in the book."
+        },
         {
           "version": "1.1.2",
           "date": "2026-12-08",
