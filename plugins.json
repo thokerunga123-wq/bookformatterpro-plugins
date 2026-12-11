@@ -361,9 +361,14 @@
       "name": "Fiction Writer",
       "entry": "src/fiction-writer/index.html",
       "description": "Writes fiction chapter by chapter.",
-      "version": "1.1.4",
+      "version": "1.1.5",
       "minAppVersion": "1.0.0",
       "changelog": [
+        {
+          "version": "1.1.5",
+          "date": "2026-12-11",
+          "notes": "Rebuilt with BookFormatter Pro 1.4.0 (shared code update)."
+        },
         {
           "version": "1.1.4",
           "date": "2026-12-09",

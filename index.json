@@ -509,16 +509,23 @@
     "fiction-writer": {
       "name": "Fiction Writer",
       "description": "Writes fiction chapter by chapter.",
-      "version": "1.1.4",
+      "version": "1.1.5",
       "minAppVersion": "1.0.0",
       "entry": "src/fiction-writer/index.html",
-      "size": 207348,
-      "sha256": "0eb7fdff6513dc76f22cb18ff5250aa1950805cc05e2f9e3aac5fcd7e4c87dd3",
-      "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/fiction-writer-v1.1.4/fiction-writer-1.1.4.bfpk",
-      "contentHash": "bd317785b32e1c3744dfcbd00764c76be5ff6d3f81a12e1d4bb3fcb3d24627fb",
-      "releasedAt": "2026-12-09",
-      "notes": "Cover Prompts: Beam Cover Prompt now has your AI write one complete front cover prompt for an image generator. Every cover field has 100+ options (vibe, must-have, camera, text layout, lettering, title treatment). Shuffle fills every field with a fresh set that suits the book's genre and mood. Larger, better-placed typography. Each book gets its own cast of characters.",
+      "size": 206514,
+      "sha256": "f964544e801b3a4dff2662965211da0eb80efb7e58b6d17f4509007530a5ed54",
+      "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/fiction-writer-v1.1.5/fiction-writer-1.1.5.bfpk",
+      "contentHash": "c2f6e42a98d61d8bf9d7d3493c4feedc98578a65d2d149e6fa5eb475e76542ce",
+      "releasedAt": "2026-12-11",
+      "notes": "Rebuilt with BookFormatter Pro 1.4.0 (shared code update).",
       "history": [
+        {
+          "version": "1.1.5",
+          "sha256": "f964544e801b3a4dff2662965211da0eb80efb7e58b6d17f4509007530a5ed54",
+          "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/fiction-writer-v1.1.5/fiction-writer-1.1.5.bfpk",
+          "releasedAt": "2026-12-11",
+          "notes": "Rebuilt with BookFormatter Pro 1.4.0 (shared code update)."
+        },
         {
           "version": "1.1.4",
           "sha256": "0eb7fdff6513dc76f22cb18ff5250aa1950805cc05e2f9e3aac5fcd7e4c87dd3",
@@ -1310,6 +1317,6 @@
       }
     ]
   },
-  "generatedAt": "2026-12-11T01:21:22.402Z",
+  "generatedAt": "2026-12-11T01:21:22.749Z",
   "repo": "thokerunga123-wq/bookformatterpro-plugins"
 }
