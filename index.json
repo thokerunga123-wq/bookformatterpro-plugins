@@ -431,16 +431,23 @@
     "outline-book-writer": {
       "name": "Outline Book Writer",
       "description": "Writes non-fiction books from an outline.",
-      "version": "1.1.6",
+      "version": "1.1.7",
       "minAppVersion": "1.0.0",
       "entry": "src/outline-book-writer/index.html",
-      "size": 171872,
-      "sha256": "670d06c0defbf42042844daec662fd9d36554efc165c502c5b8f74735ab85f81",
-      "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/outline-book-writer-v1.1.6/outline-book-writer-1.1.6.bfpk",
-      "contentHash": "25d5c3eb38f921d754472167736233fac51488a08a5f0101aaf834b67687c0ee",
-      "releasedAt": "2026-12-08",
-      "notes": "Beam only marks a section as sent when the prompt really reached the clipboard, and says so when it did not. New Clear Outline button clears just the outline. Your outline and the author, reader and topic fields now save as you type and come back after a reload. The outline parser accepts more chapter heading styles and removes quotes around titles.",
+      "size": 169988,
+      "sha256": "8cc2f32c88719b8dc6c683d01d7315834e9a99b3e83c62d48ae1e387940edf10",
+      "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/outline-book-writer-v1.1.7/outline-book-writer-1.1.7.bfpk",
+      "contentHash": "3df2d968f816321500d0cc7c13d75e629a877389bb04544016a72c4d9aa632d6",
+      "releasedAt": "2026-12-11",
+      "notes": "Rebuilt with BookFormatter Pro 1.4.0 (shared code update).",
       "history": [
+        {
+          "version": "1.1.7",
+          "sha256": "8cc2f32c88719b8dc6c683d01d7315834e9a99b3e83c62d48ae1e387940edf10",
+          "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/outline-book-writer-v1.1.7/outline-book-writer-1.1.7.bfpk",
+          "releasedAt": "2026-12-11",
+          "notes": "Rebuilt with BookFormatter Pro 1.4.0 (shared code update)."
+        },
         {
           "version": "1.1.6",
           "sha256": "670d06c0defbf42042844daec662fd9d36554efc165c502c5b8f74735ab85f81",
@@ -1303,6 +1310,6 @@
       }
     ]
   },
-  "generatedAt": "2026-12-11T01:21:22.070Z",
+  "generatedAt": "2026-12-11T01:21:22.402Z",
   "repo": "thokerunga123-wq/bookformatterpro-plugins"
 }
