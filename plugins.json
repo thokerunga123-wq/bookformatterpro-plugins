@@ -761,9 +761,14 @@
       "name": "Topic Ideas",
       "entry": "src/book-topic-ideas/index.html",
       "description": "Book topic research.",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "minAppVersion": "1.0.0",
       "changelog": [
+        {
+          "version": "1.1.2",
+          "date": "2026-12-11",
+          "notes": "Rebuilt with BookFormatter Pro 1.4.0 (shared code update)."
+        },
         {
           "version": "1.1.1",
           "date": "2026-09-20",

@@ -1075,16 +1075,23 @@
     "book-topic-ideas": {
       "name": "Topic Ideas",
       "description": "Book topic research.",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "minAppVersion": "1.0.0",
       "entry": "src/book-topic-ideas/index.html",
-      "size": 1205022,
-      "sha256": "354d7f8192797f1c9adc1e7c1b4a7bd333b486d83785cf84a8e43f2022f38fa5",
-      "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/book-topic-ideas-v1.1.1/book-topic-ideas-1.1.1.bfpk",
-      "contentHash": "f856d39c698315cac596b1d103efd8ca133ddfd8f8571a0ef479cd1e02bacbcf",
-      "releasedAt": "2026-09-20",
-      "notes": "Shared page engine update: more reliable PDF export and page decorations.",
+      "size": 1204047,
+      "sha256": "4d4d9b395b0d00672b90ead90bc8fd3766bad0b353e07d81738054c18401ddbf",
+      "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/book-topic-ideas-v1.1.2/book-topic-ideas-1.1.2.bfpk",
+      "contentHash": "a2223049939b553149ceb5e471cb45cc19b5d2d92d0180b782d372a789875b1a",
+      "releasedAt": "2026-12-11",
+      "notes": "Rebuilt with BookFormatter Pro 1.4.0 (shared code update).",
       "history": [
+        {
+          "version": "1.1.2",
+          "sha256": "4d4d9b395b0d00672b90ead90bc8fd3766bad0b353e07d81738054c18401ddbf",
+          "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/book-topic-ideas-v1.1.2/book-topic-ideas-1.1.2.bfpk",
+          "releasedAt": "2026-12-11",
+          "notes": "Rebuilt with BookFormatter Pro 1.4.0 (shared code update)."
+        },
         {
           "version": "1.1.1",
           "sha256": "354d7f8192797f1c9adc1e7c1b4a7bd333b486d83785cf84a8e43f2022f38fa5",
@@ -1324,6 +1331,6 @@
       }
     ]
   },
-  "generatedAt": "2026-12-11T01:21:23.067Z",
+  "generatedAt": "2026-12-11T01:21:23.469Z",
   "repo": "thokerunga123-wq/bookformatterpro-plugins"
 }
