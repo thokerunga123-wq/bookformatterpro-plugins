@@ -116,9 +116,14 @@
       "name": "Book Cover Pro",
       "entry": "src/book-cover/index.html",
       "description": "AI cover and mockup tools and the full-wrap KDP cover creator.",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "minAppVersion": "1.0.0",
       "changelog": [
+        {
+          "version": "1.3.0",
+          "date": "2026-12-11",
+          "notes": "Simpler Book Cover: full-wrap cover only (AI Cover and Mockup tabs hidden), wider panel, and settings in 10 numbered, collapsible steps with the Send and Exec buttons at step 6. Custom trim size. 10 new spine text designs (gold foil, neon, author plate and more) and balanced spine size controls. Drop front and back images straight onto the cover. Cover Type now defaults to Match Reference Layout, so covers follow your reference cover. Prompts carry exact KDP margins from the full-wrap layout (spine side has no bleed) and keep faces and key imagery inside the safe area. Send copies the reference cover for a first Ctrl+V and the new Copy prompt button copies the prompt for a second; nothing is typed into ChatGPT or Gemini automatically, which removes the freeze. Send Back now copies the back cover correctly."
+        },
         {
           "version": "1.2.0",
           "date": "2026-12-08",
