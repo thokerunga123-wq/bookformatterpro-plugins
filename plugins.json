@@ -616,9 +616,14 @@
       "name": "Workbook",
       "entry": "src/image-prompt-queue/sidepanel/sidepanel.html",
       "description": "Prompt writer, page generator and KDP multi-page canvas.",
-      "version": "1.1.11",
+      "version": "1.1.12",
       "minAppVersion": "1.4.0",
       "changelog": [
+        {
+          "version": "1.1.12",
+          "date": "2026-12-11",
+          "notes": "The new Workbook: Writer and Generator tabs, answer-key grids and plain pages. Needs BookFormatter Pro 1.4.0."
+        },
         {
           "version": "1.1.11",
           "date": "2026-10-04",

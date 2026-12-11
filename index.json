@@ -869,16 +869,23 @@
     "image-prompt-queue": {
       "name": "Workbook",
       "description": "Prompt writer, page generator and KDP multi-page canvas.",
-      "version": "1.1.11",
-      "minAppVersion": "1.0.0",
+      "version": "1.1.12",
+      "minAppVersion": "1.4.0",
       "entry": "src/image-prompt-queue/sidepanel/sidepanel.html",
-      "size": 389014,
-      "sha256": "fd03190984723c1d869ef08a5d86bf7a93450833e4e4155886eaa3df89778844",
-      "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/image-prompt-queue-v1.1.11/image-prompt-queue-1.1.11.bfpk",
-      "contentHash": "d2c8b1805235d9705406baba32891375498f1635a597133f499d64e6f97a5171",
-      "releasedAt": "2026-10-04",
-      "notes": "Prompt Writer: 'Page type' is now 'Book type' (5 simplified choices), with a new 'Book pages' field letting you tick several of that type's 20 variants to mix across the book -- the AI is told to plan the mix deliberately across all content pages instead of repeating one layout. New Guidance and Difficulty-progression controls, and an optional Subjects list to cycle through specific subjects instead of leaving every page to the AI's own choice. Generated prompts are also more reliable: a resolved grey/no-grey contradiction, a per-page text-load cap, a ban on mindless repeated labels, a print-legibility floor, a defined icon-row sequence rule, named decoration placement instead of vague overlap rules, a consistent title/copyright-page emblem, a Contents Page safeguard, a RENDER RISK and POST-PROCESS line on every prompt, and (when mixing types) a page-type-order summary at the end.",
+      "size": 110153,
+      "sha256": "52a1c4a6b1d2de636be56b9fcc18761cdc3313e40d3f21fd829a38caf9181613",
+      "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/image-prompt-queue-v1.1.12/image-prompt-queue-1.1.12.bfpk",
+      "contentHash": "456f876a09f35dcdbe070f6c06574942bef036ad828c4b06cdbc9ab31aa64146",
+      "releasedAt": "2026-12-11",
+      "notes": "The new Workbook: Writer and Generator tabs, answer-key grids and plain pages. Needs BookFormatter Pro 1.4.0.",
       "history": [
+        {
+          "version": "1.1.12",
+          "sha256": "52a1c4a6b1d2de636be56b9fcc18761cdc3313e40d3f21fd829a38caf9181613",
+          "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/image-prompt-queue-v1.1.12/image-prompt-queue-1.1.12.bfpk",
+          "releasedAt": "2026-12-11",
+          "notes": "The new Workbook: Writer and Generator tabs, answer-key grids and plain pages. Needs BookFormatter Pro 1.4.0."
+        },
         {
           "version": "1.1.11",
           "sha256": "fd03190984723c1d869ef08a5d86bf7a93450833e4e4155886eaa3df89778844",
@@ -1296,6 +1303,6 @@
       }
     ]
   },
-  "generatedAt": "2026-12-11T01:21:21.167Z",
+  "generatedAt": "2026-12-11T01:21:22.070Z",
   "repo": "thokerunga123-wq/bookformatterpro-plugins"
 }
