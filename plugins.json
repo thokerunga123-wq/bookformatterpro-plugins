@@ -396,9 +396,14 @@
       "name": "Response Collector",
       "entry": "src/response-collector/index.html",
       "description": "Collects AI chat responses into a manuscript.",
-      "version": "2.0.13",
+      "version": "2.0.14",
       "minAppVersion": "1.4.0",
       "changelog": [
+        {
+          "version": "2.0.14",
+          "date": "2026-12-11",
+          "notes": "Perplexity replaces Meta AI in the AI list. Collector fixes for Gemini, Grok, Kimi, Qwen and Perplexity. Needs BookFormatter Pro 1.4.0."
+        },
         {
           "version": "2.0.13",
           "date": "2026-12-09",
