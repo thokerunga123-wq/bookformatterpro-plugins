@@ -1032,16 +1032,23 @@
     "pdf-editor": {
       "name": "PDF Editor",
       "description": "Open, reorder, edit and number PDF pages.",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "minAppVersion": "1.0.0",
       "entry": "src/pdf-editor/index.html",
-      "size": 234163,
-      "sha256": "c55ea7f1f5b3b028f0d513d9fb5289245abda9e4e4b72941f1d8edabbd3bfd53",
-      "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/pdf-editor-v1.1.1/pdf-editor-1.1.1.bfpk",
-      "contentHash": "df8d65fe2131561c8a764ebf50ff59c3b4a26524d0d51197f026fde035266e72",
-      "releasedAt": "2026-09-20",
-      "notes": "Shared page engine update: more reliable PDF export and page decorations.",
+      "size": 233245,
+      "sha256": "14bf2372afc654e8347114545bdf5e487f0811a6bb997430277287b35660f150",
+      "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/pdf-editor-v1.1.2/pdf-editor-1.1.2.bfpk",
+      "contentHash": "36e08e8b46a205b18389cbb8091749db1c3fda0ed8d0bdcf2a75bf0632d66695",
+      "releasedAt": "2026-12-11",
+      "notes": "Rebuilt with BookFormatter Pro 1.4.0 (shared code update).",
       "history": [
+        {
+          "version": "1.1.2",
+          "sha256": "14bf2372afc654e8347114545bdf5e487f0811a6bb997430277287b35660f150",
+          "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/pdf-editor-v1.1.2/pdf-editor-1.1.2.bfpk",
+          "releasedAt": "2026-12-11",
+          "notes": "Rebuilt with BookFormatter Pro 1.4.0 (shared code update)."
+        },
         {
           "version": "1.1.1",
           "sha256": "c55ea7f1f5b3b028f0d513d9fb5289245abda9e4e4b72941f1d8edabbd3bfd53",
@@ -1317,6 +1324,6 @@
       }
     ]
   },
-  "generatedAt": "2026-12-11T01:21:22.749Z",
+  "generatedAt": "2026-12-11T01:21:23.067Z",
   "repo": "thokerunga123-wq/bookformatterpro-plugins"
 }
