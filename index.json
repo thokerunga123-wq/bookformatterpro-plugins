@@ -1118,16 +1118,23 @@
     "cookbook-writer-pro": {
       "name": "Cookbook Writer Pro",
       "description": "Writes and prepares cookbooks.",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "minAppVersion": "1.0.0",
       "entry": "src/cookbook-writer-pro/index.html",
-      "size": 93294,
-      "sha256": "ee489efc7e7aac537807900fe41cf7f6536123d2fe74808ec63ef18c1b5ed62d",
-      "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/cookbook-writer-pro-v1.1.2/cookbook-writer-pro-1.1.2.bfpk",
-      "contentHash": "b9b389d0626cbcb796d2084dd359cb16fed4e7f37493f8ef14f2478f76a10687",
-      "releasedAt": "2026-09-27",
-      "notes": "Add English target language support and fix author name mapping in prompt.",
+      "size": 92393,
+      "sha256": "4f0baa85666222c0126fab58954843befc99e8e58abc1c7b36e63fe335aea711",
+      "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/cookbook-writer-pro-v1.1.3/cookbook-writer-pro-1.1.3.bfpk",
+      "contentHash": "b5f343b5185339a90ef1ec4c9a35287243fad056bffe787b672c5efd134ecd0d",
+      "releasedAt": "2026-12-11",
+      "notes": "Rebuilt with BookFormatter Pro 1.4.0 (shared code update).",
       "history": [
+        {
+          "version": "1.1.3",
+          "sha256": "4f0baa85666222c0126fab58954843befc99e8e58abc1c7b36e63fe335aea711",
+          "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/cookbook-writer-pro-v1.1.3/cookbook-writer-pro-1.1.3.bfpk",
+          "releasedAt": "2026-12-11",
+          "notes": "Rebuilt with BookFormatter Pro 1.4.0 (shared code update)."
+        },
         {
           "version": "1.1.2",
           "sha256": "ee489efc7e7aac537807900fe41cf7f6536123d2fe74808ec63ef18c1b5ed62d",
@@ -1331,6 +1338,6 @@
       }
     ]
   },
-  "generatedAt": "2026-12-11T01:21:23.469Z",
+  "generatedAt": "2026-12-11T01:21:23.788Z",
   "repo": "thokerunga123-wq/bookformatterpro-plugins"
 }
