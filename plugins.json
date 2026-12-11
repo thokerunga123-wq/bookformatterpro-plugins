@@ -397,7 +397,7 @@
       "entry": "src/response-collector/index.html",
       "description": "Collects AI chat responses into a manuscript.",
       "version": "2.0.13",
-      "minAppVersion": "1.2.2",
+      "minAppVersion": "1.4.0",
       "changelog": [
         {
           "version": "2.0.13",
@@ -612,7 +612,7 @@
       "entry": "src/image-prompt-queue/sidepanel/sidepanel.html",
       "description": "Prompt writer, page generator and KDP multi-page canvas.",
       "version": "1.1.11",
-      "minAppVersion": "1.0.0",
+      "minAppVersion": "1.4.0",
       "changelog": [
         {
           "version": "1.1.11",
