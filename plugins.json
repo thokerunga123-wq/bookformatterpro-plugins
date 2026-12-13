@@ -196,9 +196,14 @@
       "name": "Recipe Formatter Pro",
       "entry": "src/recipe-formatter-pro/sidepanel/sidepanel.html",
       "description": "Formats recipes and cookbooks.",
-      "version": "1.1.7",
+      "version": "1.1.8",
       "minAppVersion": "1.0.0",
       "changelog": [
+        {
+          "version": "1.1.8",
+          "date": "2026-12-13",
+          "notes": "Generate List: the Send button now opens ChatGPT itself (renamed Send to ChatGPT), because ChatGPT no longer offers personal GPTs. The prompt it sends now does everything the old Cookbook Recipe List Generator GPT did: it writes the full recipe list straight away without asking questions, groups recipes under warm chapter names, and uses the exact layout Load Prompts reads (title, subtitle and author lines, then # chapter headings with numbered recipes)."
+        },
         {
           "version": "1.1.7",
           "date": "2026-10-12",

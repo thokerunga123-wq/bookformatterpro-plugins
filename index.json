@@ -274,16 +274,23 @@
     "recipe-formatter-pro": {
       "name": "Recipe Formatter Pro",
       "description": "Formats recipes and cookbooks.",
-      "version": "1.1.7",
+      "version": "1.1.8",
       "minAppVersion": "1.0.0",
       "entry": "src/recipe-formatter-pro/sidepanel/sidepanel.html",
-      "size": 497603,
-      "sha256": "6ed8771dd8b0bcfcb8aba39f0df29347e485f27cea9ac2777c3fc36bba6ae208",
-      "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/recipe-formatter-pro-v1.1.7/recipe-formatter-pro-1.1.7.bfpk",
-      "contentHash": "556155cc3a708dc943b2901604b5ea07eec7e4845283bf1ab35f9c3fefababcc",
-      "releasedAt": "2026-10-12",
-      "notes": "Cookbook plugin: recipe text written in other styles now reads correctly - bold titles and headers, emoji headers and check-mark bullets, markdown tables, missing section headers, ALL CAPS, one-line sections, a whole method written as one paragraph, Equipment sections, metric units and AI chatter before or after the recipes. Titles can also be found using the recipe list loaded in Generate List, which also restores missing chapters. Text in the usual format reads exactly as before. Format & Preview now shows a note when a different reading was used and a list of things to check before exporting (recipes with no ingredients or directions, recipes that may be merged, recipes from your list missing from the text); click one to jump to it.",
+      "size": 502449,
+      "sha256": "c55b0080f7e83180043c6e59d757e16ae958cb1a7038c70d814d4d7d02ec5ac2",
+      "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/recipe-formatter-pro-v1.1.8/recipe-formatter-pro-1.1.8.bfpk",
+      "contentHash": "a6ba94f0a90b0097703c1acaf3f0c330dc300bb0d72f45ae24e9a119d2e0f892",
+      "releasedAt": "2026-12-13",
+      "notes": "Generate List: the Send button now opens ChatGPT itself (renamed Send to ChatGPT), because ChatGPT no longer offers personal GPTs. The prompt it sends now does everything the old Cookbook Recipe List Generator GPT did: it writes the full recipe list straight away without asking questions, groups recipes under warm chapter names, and uses the exact layout Load Prompts reads (title, subtitle and author lines, then # chapter headings with numbered recipes).",
       "history": [
+        {
+          "version": "1.1.8",
+          "sha256": "c55b0080f7e83180043c6e59d757e16ae958cb1a7038c70d814d4d7d02ec5ac2",
+          "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/recipe-formatter-pro-v1.1.8/recipe-formatter-pro-1.1.8.bfpk",
+          "releasedAt": "2026-12-13",
+          "notes": "Generate List: the Send button now opens ChatGPT itself (renamed Send to ChatGPT), because ChatGPT no longer offers personal GPTs. The prompt it sends now does everything the old Cookbook Recipe List Generator GPT did: it writes the full recipe list straight away without asking questions, groups recipes under warm chapter names, and uses the exact layout Load Prompts reads (title, subtitle and author lines, then # chapter headings with numbered recipes)."
+        },
         {
           "version": "1.1.7",
           "sha256": "6ed8771dd8b0bcfcb8aba39f0df29347e485f27cea9ac2777c3fc36bba6ae208",
@@ -1366,6 +1373,6 @@
       }
     ]
   },
-  "generatedAt": "2026-12-11T12:03:56.553Z",
+  "generatedAt": "2026-12-13T13:27:42.452Z",
   "repo": "thokerunga123-wq/bookformatterpro-plugins"
 }
