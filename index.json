@@ -1046,16 +1046,23 @@
     "pdf-editor": {
       "name": "PDF Editor",
       "description": "Open, reorder, edit and number PDF pages.",
-      "version": "1.1.2",
-      "minAppVersion": "1.0.0",
+      "version": "1.1.3",
+      "minAppVersion": "1.4.3",
       "entry": "src/pdf-editor/index.html",
-      "size": 233245,
-      "sha256": "14bf2372afc654e8347114545bdf5e487f0811a6bb997430277287b35660f150",
-      "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/pdf-editor-v1.1.2/pdf-editor-1.1.2.bfpk",
-      "contentHash": "36e08e8b46a205b18389cbb8091749db1c3fda0ed8d0bdcf2a75bf0632d66695",
-      "releasedAt": "2026-12-11",
-      "notes": "Rebuilt with BookFormatter Pro 1.4.0 (shared code update).",
+      "size": 236349,
+      "sha256": "0ba68465b84e1fd63cd505a1941ba16fe6b6a4eb2dc7898d16b945fd27507563",
+      "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/pdf-editor-v1.1.3/pdf-editor-1.1.3.bfpk",
+      "contentHash": "ba4f5d9ba7d863b21316bdeae69fc12916f4ec02e80a7b96ba320d283b2cedf0",
+      "releasedAt": "2026-12-15",
+      "notes": "Faster with large PDFs: pages show as you scroll instead of all at once. New Undo and Redo, Duplicate page and Insert PDF (add the pages of another PDF anywhere). Save a copy now works reliably. Needs BookFormatter Pro 1.4.3.",
       "history": [
+        {
+          "version": "1.1.3",
+          "sha256": "0ba68465b84e1fd63cd505a1941ba16fe6b6a4eb2dc7898d16b945fd27507563",
+          "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/pdf-editor-v1.1.3/pdf-editor-1.1.3.bfpk",
+          "releasedAt": "2026-12-15",
+          "notes": "Faster with large PDFs: pages show as you scroll instead of all at once. New Undo and Redo, Duplicate page and Insert PDF (add the pages of another PDF anywhere). Save a copy now works reliably. Needs BookFormatter Pro 1.4.3."
+        },
         {
           "version": "1.1.2",
           "sha256": "14bf2372afc654e8347114545bdf5e487f0811a6bb997430277287b35660f150",
@@ -1373,6 +1380,6 @@
       }
     ]
   },
-  "generatedAt": "2026-12-13T13:27:42.452Z",
+  "generatedAt": "2026-12-15T14:37:11.131Z",
   "repo": "thokerunga123-wq/bookformatterpro-plugins"
 }
