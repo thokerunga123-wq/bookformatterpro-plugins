@@ -421,9 +421,14 @@
       "name": "Response Collector",
       "entry": "src/response-collector/index.html",
       "description": "Collects AI chat responses into a manuscript.",
-      "version": "2.0.14",
+      "version": "2.0.15",
       "minAppVersion": "1.4.0",
       "changelog": [
+        {
+          "version": "2.0.15",
+          "date": "2026-12-15",
+          "notes": "Cookbook improvements and title font updates."
+        },
         {
           "version": "2.0.14",
           "date": "2026-12-11",

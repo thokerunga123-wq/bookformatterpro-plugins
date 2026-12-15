@@ -594,16 +594,23 @@
     "response-collector": {
       "name": "Response Collector",
       "description": "Collects AI chat responses into a manuscript.",
-      "version": "2.0.14",
+      "version": "2.0.15",
       "minAppVersion": "1.4.0",
       "entry": "src/response-collector/index.html",
-      "size": 11497581,
-      "sha256": "1f599a6373e73d665dfd1587ed629099407a3241189ff65a772d867c9387c5e3",
-      "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/response-collector-v2.0.14/response-collector-2.0.14.bfpk",
-      "contentHash": "17e7fcbeca9316a9dfdaf98d329f0fb318bd13863e2fd85b8146e0d51668c1df",
-      "releasedAt": "2026-12-11",
-      "notes": "Perplexity replaces Meta AI in the AI list. Collector fixes for Gemini, Grok, Kimi, Qwen and Perplexity. Needs BookFormatter Pro 1.4.0.",
+      "size": 12744430,
+      "sha256": "9fba286bd0e200ca4b163f54a1d17013f803f6ba53e7862e917709c58b085a55",
+      "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/response-collector-v2.0.15/response-collector-2.0.15.bfpk",
+      "contentHash": "60a34f2448cb3918d513808aea27da0ae26b9acf36264f503689807de87b8a45",
+      "releasedAt": "2026-12-15",
+      "notes": "Cookbook improvements and title font updates.",
       "history": [
+        {
+          "version": "2.0.15",
+          "sha256": "9fba286bd0e200ca4b163f54a1d17013f803f6ba53e7862e917709c58b085a55",
+          "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/response-collector-v2.0.15/response-collector-2.0.15.bfpk",
+          "releasedAt": "2026-12-15",
+          "notes": "Cookbook improvements and title font updates."
+        },
         {
           "version": "2.0.14",
           "sha256": "1f599a6373e73d665dfd1587ed629099407a3241189ff65a772d867c9387c5e3",
@@ -1387,6 +1394,6 @@
       }
     ]
   },
-  "generatedAt": "2026-12-15T14:37:11.865Z",
+  "generatedAt": "2026-12-15T14:37:12.772Z",
   "repo": "thokerunga123-wq/bookformatterpro-plugins"
 }
