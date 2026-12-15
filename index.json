@@ -402,16 +402,23 @@
     "autoflow-pro": {
       "name": "AutoFlow Pro",
       "description": "Automates Google Flow image generation and downloads.",
-      "version": "1.1.4",
+      "version": "1.1.5",
       "minAppVersion": "1.0.0",
       "entry": "src/autoflow-pro/sidepanel.html",
-      "size": 154626,
-      "sha256": "a147620f46fe52e16a70941dcab06c75c747855f8e8c592a1e7c93b280381005",
-      "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/autoflow-pro-v1.1.4/autoflow-pro-1.1.4.bfpk",
-      "contentHash": "ad5541e77474c7b68d0f08f0d9d9b4f5ee0dbd85af1ae720dce89837944c36ed",
-      "releasedAt": "2026-10-12",
-      "notes": "Added two buttons next to Copy for Flow Agent / Paste to Flow: Copy Batch Rules (instructs the Flow Agent to process 10 images per turn, report how many remain, and ask before continuing) and Copy Verify & Fix Rules (instructs the Agent to check every prompt actually produced an image, retry failures immediately, and only confirm the set ready for download once everything is accounted for).",
+      "size": 157498,
+      "sha256": "b9ca3ab505803fef1fe8070c297654bd1d1a4d93d95d5c792058a64452ee5ca5",
+      "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/autoflow-pro-v1.1.5/autoflow-pro-1.1.5.bfpk",
+      "contentHash": "0ca7fcd69a9e8135ebff1aa441eb7f651c3ae898c2ae8bc10c229ae1bebed387",
+      "releasedAt": "2026-12-15",
+      "notes": "New Continue button: resume a stopped run from where it left off.",
       "history": [
+        {
+          "version": "1.1.5",
+          "sha256": "b9ca3ab505803fef1fe8070c297654bd1d1a4d93d95d5c792058a64452ee5ca5",
+          "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/autoflow-pro-v1.1.5/autoflow-pro-1.1.5.bfpk",
+          "releasedAt": "2026-12-15",
+          "notes": "New Continue button: resume a stopped run from where it left off."
+        },
         {
           "version": "1.1.4",
           "sha256": "a147620f46fe52e16a70941dcab06c75c747855f8e8c592a1e7c93b280381005",
@@ -1408,6 +1415,6 @@
       }
     ]
   },
-  "generatedAt": "2026-12-15T14:37:15.195Z",
+  "generatedAt": "2026-12-15T14:37:15.566Z",
   "repo": "thokerunga123-wq/bookformatterpro-plugins"
 }

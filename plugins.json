@@ -286,9 +286,14 @@
       "name": "AutoFlow Pro",
       "entry": "src/autoflow-pro/sidepanel.html",
       "description": "Automates Google Flow image generation and downloads.",
-      "version": "1.1.4",
+      "version": "1.1.5",
       "minAppVersion": "1.0.0",
       "changelog": [
+        {
+          "version": "1.1.5",
+          "date": "2026-12-15",
+          "notes": "New Continue button: resume a stopped run from where it left off."
+        },
         {
           "version": "1.1.4",
           "date": "2026-10-12",
