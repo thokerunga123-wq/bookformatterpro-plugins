@@ -181,9 +181,14 @@
       "name": "Images",
       "entry": "src/images/index.html",
       "description": "Image tools for book pages.",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "minAppVersion": "1.0.0",
       "changelog": [
+        {
+          "version": "1.1.1",
+          "date": "2026-12-15",
+          "notes": "YT Capture: new Download All (ZIP) button saves every captured image in one ZIP file."
+        },
         {
           "version": "1.1.0",
           "date": "2026-09-20",

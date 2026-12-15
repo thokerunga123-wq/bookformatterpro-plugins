@@ -252,16 +252,23 @@
     "images": {
       "name": "Images",
       "description": "Image tools for book pages.",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "minAppVersion": "1.0.0",
       "entry": "src/images/index.html",
-      "size": 1957996,
-      "sha256": "a8a93948d7f3de1273d88452960e724c34de35e7999ca45f2b8eb8eba5d280f2",
-      "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/images-v1.1.0/images-1.1.0.bfpk",
-      "contentHash": "a1811ee863fe688525b057b647d7d3e4c3b42c28d169ced39efc17f23c9a48a8",
-      "releasedAt": "2026-09-20",
-      "notes": "Version 1.1.0: updated Settings panel and update tools.",
+      "size": 1961543,
+      "sha256": "079b6f42ded15fc24efb858cd139270e55c73446936e0e1734bd390c1b28a76b",
+      "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/images-v1.1.1/images-1.1.1.bfpk",
+      "contentHash": "e1d574fddc8ba5ec6911123523f401c32dda241af98146eda14395dd20a751e0",
+      "releasedAt": "2026-12-15",
+      "notes": "YT Capture: new Download All (ZIP) button saves every captured image in one ZIP file.",
       "history": [
+        {
+          "version": "1.1.1",
+          "sha256": "079b6f42ded15fc24efb858cd139270e55c73446936e0e1734bd390c1b28a76b",
+          "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/images-v1.1.1/images-1.1.1.bfpk",
+          "releasedAt": "2026-12-15",
+          "notes": "YT Capture: new Download All (ZIP) button saves every captured image in one ZIP file."
+        },
         {
           "version": "1.1.0",
           "sha256": "a8a93948d7f3de1273d88452960e724c34de35e7999ca45f2b8eb8eba5d280f2",
@@ -1401,6 +1408,6 @@
       }
     ]
   },
-  "generatedAt": "2026-12-15T14:37:14.383Z",
+  "generatedAt": "2026-12-15T14:37:15.195Z",
   "repo": "thokerunga123-wq/bookformatterpro-plugins"
 }
