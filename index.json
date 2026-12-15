@@ -1224,13 +1224,20 @@
   },
   "app": {
     "name": "BookFormatter Pro",
-    "version": "1.4.2",
-    "size": 30020404,
-    "sha256": "adffca2112a7baeba31a26d5e5f52abf8611efd97279defe7d6671081f47eb71",
-    "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/app-v1.4.2/BookFormatterPro-1.4.2-setup.exe",
-    "releasedAt": "2026-12-11",
-    "notes": "App 1.4.2: more reliable updates. The app now looks for app and plugin updates every few hours while it is open, not only when it starts, and tries again after 1 and 5 minutes when the update server cannot be reached. Downloads that stall or drop continue where they stopped instead of failing. Plugin updates retry when antivirus briefly locks the folder. If an update cannot install, a Download manually button gets the installer in your browser, and Settings says clearly when the update server cannot be reached.",
+    "version": "1.4.3",
+    "size": 31140692,
+    "sha256": "f98760226950f0f22439416f94ad8a2386e6abf8edd739c35a5fa18220262cf2",
+    "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/app-v1.4.3/BookFormatterPro-1.4.3-setup.exe",
+    "releasedAt": "2026-12-15",
+    "notes": "App 1.4.3: All downloads now go to one place, with a Downloads list (open, show in folder, remove) and an optional folder per plugin. Google search in the built-in browser no longer crashes. Bookmark star in the address bar. PDF Editor is faster with large PDFs and adds Undo and Redo, Duplicate page and Insert PDF. Includes Book Writer 1.1.8 (every book gets its own voice; Introduction and Conclusion are 3/4 of a chapter), YT Capture Download All (ZIP) and the AutoFlow Continue button.",
     "history": [
+      {
+        "version": "1.4.3",
+        "sha256": "f98760226950f0f22439416f94ad8a2386e6abf8edd739c35a5fa18220262cf2",
+        "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/app-v1.4.3/BookFormatterPro-1.4.3-setup.exe",
+        "releasedAt": "2026-12-15",
+        "notes": "App 1.4.3: All downloads now go to one place, with a Downloads list (open, show in folder, remove) and an optional folder per plugin. Google search in the built-in browser no longer crashes. Bookmark star in the address bar. PDF Editor is faster with large PDFs and adds Undo and Redo, Duplicate page and Insert PDF. Includes Book Writer 1.1.8 (every book gets its own voice; Introduction and Conclusion are 3/4 of a chapter), YT Capture Download All (ZIP) and the AutoFlow Continue button."
+      },
       {
         "version": "1.4.2",
         "sha256": "adffca2112a7baeba31a26d5e5f52abf8611efd97279defe7d6671081f47eb71",
@@ -1415,6 +1422,6 @@
       }
     ]
   },
-  "generatedAt": "2026-12-15T14:37:15.566Z",
+  "generatedAt": "2026-12-15T14:37:19.800Z",
   "repo": "thokerunga123-wq/bookformatterpro-plugins"
 }
