@@ -445,16 +445,23 @@
     "outline-book-writer": {
       "name": "Outline Book Writer",
       "description": "Writes non-fiction books from an outline.",
-      "version": "1.1.7",
+      "version": "1.1.8",
       "minAppVersion": "1.0.0",
       "entry": "src/outline-book-writer/index.html",
-      "size": 169988,
-      "sha256": "8cc2f32c88719b8dc6c683d01d7315834e9a99b3e83c62d48ae1e387940edf10",
-      "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/outline-book-writer-v1.1.7/outline-book-writer-1.1.7.bfpk",
-      "contentHash": "3df2d968f816321500d0cc7c13d75e629a877389bb04544016a72c4d9aa632d6",
-      "releasedAt": "2026-12-11",
-      "notes": "Rebuilt with BookFormatter Pro 1.4.0 (shared code update).",
+      "size": 207577,
+      "sha256": "cd9f12cd5abd038e38f07b24d2553157c196532a701b5ad9c776805d7f1c3984",
+      "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/outline-book-writer-v1.1.8/outline-book-writer-1.1.8.bfpk",
+      "contentHash": "44fe4ea1867a845814a6544b453c8b7b869b5fe539edfd3bd66ad8bda3328147",
+      "releasedAt": "2026-12-15",
+      "notes": "Book Writer: one Write Your Book tab with 6 collapsible steps from top to bottom. Every book now gets its own voice (narrator, rhythm, humour, analogies, example names) and its own outline structure, so books on the same topic sound different; a New voice button and an optional Your angle or personal story box. Generate Outline works with just a title, copies the prompt and shows how to paste it. Shorter sub-chapter headings. Introduction and Conclusion are 3/4 the length of the shortest chapter. Prompts are 25% shorter and forbid invented statistics, studies and quotes.",
       "history": [
+        {
+          "version": "1.1.8",
+          "sha256": "cd9f12cd5abd038e38f07b24d2553157c196532a701b5ad9c776805d7f1c3984",
+          "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/outline-book-writer-v1.1.8/outline-book-writer-1.1.8.bfpk",
+          "releasedAt": "2026-12-15",
+          "notes": "Book Writer: one Write Your Book tab with 6 collapsible steps from top to bottom. Every book now gets its own voice (narrator, rhythm, humour, analogies, example names) and its own outline structure, so books on the same topic sound different; a New voice button and an optional Your angle or personal story box. Generate Outline works with just a title, copies the prompt and shows how to paste it. Shorter sub-chapter headings. Introduction and Conclusion are 3/4 the length of the shortest chapter. Prompts are 25% shorter and forbid invented statistics, studies and quotes."
+        },
         {
           "version": "1.1.7",
           "sha256": "8cc2f32c88719b8dc6c683d01d7315834e9a99b3e83c62d48ae1e387940edf10",
@@ -1380,6 +1387,6 @@
       }
     ]
   },
-  "generatedAt": "2026-12-15T14:37:11.131Z",
+  "generatedAt": "2026-12-15T14:37:11.865Z",
   "repo": "thokerunga123-wq/bookformatterpro-plugins"
 }
