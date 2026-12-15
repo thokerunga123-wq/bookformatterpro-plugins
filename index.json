@@ -40,16 +40,23 @@
     "book-formatter-pro": {
       "name": "Book Formatter Pro",
       "description": "Formats manuscripts into print-ready books.",
-      "version": "1.1.13",
+      "version": "1.1.14",
       "minAppVersion": "1.0.0",
       "entry": "src/book-formatter-pro/sidepanel/sidepanel.html",
-      "size": 13318019,
-      "sha256": "76a9d0679bce0562a7ae01b8f9238fd485298b9f2aaefc4edd84033889b6f2de",
-      "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/book-formatter-pro-v1.1.13/book-formatter-pro-1.1.13.bfpk",
-      "contentHash": "f16d1b43606040d0d7315ce5c0526d6f19e28f2a112045421df9e610a6dea5d2",
-      "releasedAt": "2026-12-09",
-      "notes": "Designed Format: Amazon KDP page setup (KDP trim sizes with/without bleed, KDP margin minimums, optional mirror margins, bleed on the outside edge, title and copyright pages kept even), Introduction/Conclusion use the chapter label, Text Size fixes, Roman numeral support in the table of contents.",
+      "size": 13318734,
+      "sha256": "d8d02f62066a8662d0664f5969eda74480045a0b352ece6cd9f73d85f1053871",
+      "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/book-formatter-pro-v1.1.14/book-formatter-pro-1.1.14.bfpk",
+      "contentHash": "b012dd58456fddb2005bf9d407fb9e771f160ee5f2bedbca14155537c8493600",
+      "releasedAt": "2026-12-15",
+      "notes": "Cookbook layout improvements.",
       "history": [
+        {
+          "version": "1.1.14",
+          "sha256": "d8d02f62066a8662d0664f5969eda74480045a0b352ece6cd9f73d85f1053871",
+          "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/book-formatter-pro-v1.1.14/book-formatter-pro-1.1.14.bfpk",
+          "releasedAt": "2026-12-15",
+          "notes": "Cookbook layout improvements."
+        },
         {
           "version": "1.1.13",
           "sha256": "76a9d0679bce0562a7ae01b8f9238fd485298b9f2aaefc4edd84033889b6f2de",
@@ -1394,6 +1401,6 @@
       }
     ]
   },
-  "generatedAt": "2026-12-15T14:37:12.772Z",
+  "generatedAt": "2026-12-15T14:37:14.383Z",
   "repo": "thokerunga123-wq/bookformatterpro-plugins"
 }

@@ -31,9 +31,14 @@
       "name": "Book Formatter Pro",
       "entry": "src/book-formatter-pro/sidepanel/sidepanel.html",
       "description": "Formats manuscripts into print-ready books.",
-      "version": "1.1.13",
+      "version": "1.1.14",
       "minAppVersion": "1.0.0",
       "changelog": [
+        {
+          "version": "1.1.14",
+          "date": "2026-12-15",
+          "notes": "Cookbook layout improvements."
+        },
         {
           "version": "1.1.13",
           "date": "2026-12-09",
