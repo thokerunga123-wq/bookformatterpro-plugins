@@ -860,6 +860,21 @@
           "notes": "First release."
         }
       ]
+    },
+    {
+      "id": "aplus-content",
+      "name": "A+ Content",
+      "entry": "src/aplus-content/index.html",
+      "description": "Designs Amazon A+ Content images for books.",
+      "version": "1.1.0",
+      "minAppVersion": "1.4.4",
+      "changelog": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-16",
+          "notes": "First release: A+ Content designs Amazon A+ images for books from your front cover and inside photos, with per-image book visuals, ChatGPT/Gemini Send and Exec steps, and export at Amazon's exact sizes."
+        }
+      ]
     }
   ]
 }

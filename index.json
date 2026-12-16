@@ -1220,6 +1220,28 @@
           "notes": "First release."
         }
       ]
+    },
+    "aplus-content": {
+      "name": "A+ Content",
+      "description": "Designs Amazon A+ Content images for books.",
+      "version": "1.1.0",
+      "minAppVersion": "1.4.4",
+      "entry": "src/aplus-content/index.html",
+      "size": 87467,
+      "sha256": "adb9561fff90153ea619fd7d5b6d30ce96422cec6ffc319f78fb88d9a25fe655",
+      "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/aplus-content-v1.1.0/aplus-content-1.1.0.bfpk",
+      "contentHash": "6b0db30e33c7c6d2f7f28fd50e11a50dc493154e05ca2f83694e889f4abfb368",
+      "releasedAt": "2026-12-16",
+      "notes": "First release: A+ Content designs Amazon A+ images for books from your front cover and inside photos, with per-image book visuals, ChatGPT/Gemini Send and Exec steps, and export at Amazon's exact sizes.",
+      "history": [
+        {
+          "version": "1.1.0",
+          "sha256": "adb9561fff90153ea619fd7d5b6d30ce96422cec6ffc319f78fb88d9a25fe655",
+          "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/aplus-content-v1.1.0/aplus-content-1.1.0.bfpk",
+          "releasedAt": "2026-12-16",
+          "notes": "First release: A+ Content designs Amazon A+ images for books from your front cover and inside photos, with per-image book visuals, ChatGPT/Gemini Send and Exec steps, and export at Amazon's exact sizes."
+        }
+      ]
     }
   },
   "app": {
@@ -1422,6 +1444,6 @@
       }
     ]
   },
-  "generatedAt": "2026-12-15T14:37:19.800Z",
+  "generatedAt": "2026-12-16T11:18:34.431Z",
   "repo": "thokerunga123-wq/bookformatterpro-plugins"
 }
