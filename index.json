@@ -1246,13 +1246,20 @@
   },
   "app": {
     "name": "BookFormatter Pro",
-    "version": "1.4.3",
-    "size": 31140692,
-    "sha256": "f98760226950f0f22439416f94ad8a2386e6abf8edd739c35a5fa18220262cf2",
-    "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/app-v1.4.3/BookFormatterPro-1.4.3-setup.exe",
-    "releasedAt": "2026-12-15",
-    "notes": "App 1.4.3: All downloads now go to one place, with a Downloads list (open, show in folder, remove) and an optional folder per plugin. Google search in the built-in browser no longer crashes. Bookmark star in the address bar. PDF Editor is faster with large PDFs and adds Undo and Redo, Duplicate page and Insert PDF. Includes Book Writer 1.1.8 (every book gets its own voice; Introduction and Conclusion are 3/4 of a chapter), YT Capture Download All (ZIP) and the AutoFlow Continue button.",
+    "version": "1.4.4",
+    "size": 31549168,
+    "sha256": "1e9bdb6c0da7407b4fd4d7a579fe1f157cb9beeafcb93eb4270494599a45437a",
+    "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/app-v1.4.4/BookFormatterPro-1.4.4-setup.exe",
+    "releasedAt": "2026-12-16",
+    "notes": "App 1.4.4: new A+ Content plugin in the dock - design Amazon A+ images for your book from your front cover and inside photos (front cover, interior mockup, 3D mockup or no book per image), send them to ChatGPT or Gemini step by step, and export every image at Amazon's exact size. Includes Cookbook updates: chapters always start with their heading, shorter paragraphs, one first-person and three third-person voices, a factual Introduction with no stories, and the author is never mentioned in the book.",
     "history": [
+      {
+        "version": "1.4.4",
+        "sha256": "1e9bdb6c0da7407b4fd4d7a579fe1f157cb9beeafcb93eb4270494599a45437a",
+        "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/app-v1.4.4/BookFormatterPro-1.4.4-setup.exe",
+        "releasedAt": "2026-12-16",
+        "notes": "App 1.4.4: new A+ Content plugin in the dock - design Amazon A+ images for your book from your front cover and inside photos (front cover, interior mockup, 3D mockup or no book per image), send them to ChatGPT or Gemini step by step, and export every image at Amazon's exact size. Includes Cookbook updates: chapters always start with their heading, shorter paragraphs, one first-person and three third-person voices, a factual Introduction with no stories, and the author is never mentioned in the book."
+      },
       {
         "version": "1.4.3",
         "sha256": "f98760226950f0f22439416f94ad8a2386e6abf8edd739c35a5fa18220262cf2",
@@ -1444,6 +1451,6 @@
       }
     ]
   },
-  "generatedAt": "2026-12-16T11:18:34.431Z",
+  "generatedAt": "2026-12-16T11:18:38.751Z",
   "repo": "thokerunga123-wq/bookformatterpro-plugins"
 }
