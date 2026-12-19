@@ -473,16 +473,23 @@
     "outline-book-writer": {
       "name": "Outline Book Writer",
       "description": "Writes non-fiction books from an outline.",
-      "version": "1.1.8",
-      "minAppVersion": "1.0.0",
+      "version": "1.1.9",
+      "minAppVersion": "1.4.5",
       "entry": "src/outline-book-writer/index.html",
-      "size": 207577,
-      "sha256": "cd9f12cd5abd038e38f07b24d2553157c196532a701b5ad9c776805d7f1c3984",
-      "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/outline-book-writer-v1.1.8/outline-book-writer-1.1.8.bfpk",
-      "contentHash": "44fe4ea1867a845814a6544b453c8b7b869b5fe539edfd3bd66ad8bda3328147",
-      "releasedAt": "2026-12-15",
-      "notes": "Book Writer: one Write Your Book tab with 6 collapsible steps from top to bottom. Every book now gets its own voice (narrator, rhythm, humour, analogies, example names) and its own outline structure, so books on the same topic sound different; a New voice button and an optional Your angle or personal story box. Generate Outline works with just a title, copies the prompt and shows how to paste it. Shorter sub-chapter headings. Introduction and Conclusion are 3/4 the length of the shortest chapter. Prompts are 25% shorter and forbid invented statistics, studies and quotes.",
+      "size": 207359,
+      "sha256": "d1d60e60e240682c471342122274720839ea8f387c513194944f1fa550636e4b",
+      "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/outline-book-writer-v1.1.9/outline-book-writer-1.1.9.bfpk",
+      "contentHash": "a5778a8959eaed5f510088eb713ba64e5cffe776386966afec2d99d739bf4456",
+      "releasedAt": "2026-12-19",
+      "notes": "Perplexity replaces Meta AI.",
       "history": [
+        {
+          "version": "1.1.9",
+          "sha256": "d1d60e60e240682c471342122274720839ea8f387c513194944f1fa550636e4b",
+          "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/outline-book-writer-v1.1.9/outline-book-writer-1.1.9.bfpk",
+          "releasedAt": "2026-12-19",
+          "notes": "Perplexity replaces Meta AI."
+        },
         {
           "version": "1.1.8",
           "sha256": "cd9f12cd5abd038e38f07b24d2553157c196532a701b5ad9c776805d7f1c3984",
@@ -1479,6 +1486,6 @@
       }
     ]
   },
-  "generatedAt": "2026-12-19T12:41:42.901Z",
+  "generatedAt": "2026-12-19T12:41:43.231Z",
   "repo": "thokerunga123-wq/bookformatterpro-plugins"
 }
