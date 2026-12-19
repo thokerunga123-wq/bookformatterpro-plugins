@@ -686,9 +686,14 @@
       "name": "Workbook",
       "entry": "src/image-prompt-queue/sidepanel/sidepanel.html",
       "description": "Prompt writer, page generator and KDP multi-page canvas.",
-      "version": "1.1.12",
+      "version": "1.1.13",
       "minAppVersion": "1.4.5",
       "changelog": [
+        {
+          "version": "1.1.13",
+          "date": "2026-12-19",
+          "notes": "Kimi opens its international site."
+        },
         {
           "version": "1.1.12",
           "date": "2026-12-11",

@@ -967,16 +967,23 @@
     "image-prompt-queue": {
       "name": "Workbook",
       "description": "Prompt writer, page generator and KDP multi-page canvas.",
-      "version": "1.1.12",
-      "minAppVersion": "1.4.0",
+      "version": "1.1.13",
+      "minAppVersion": "1.4.5",
       "entry": "src/image-prompt-queue/sidepanel/sidepanel.html",
-      "size": 110153,
-      "sha256": "52a1c4a6b1d2de636be56b9fcc18761cdc3313e40d3f21fd829a38caf9181613",
-      "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/image-prompt-queue-v1.1.12/image-prompt-queue-1.1.12.bfpk",
-      "contentHash": "456f876a09f35dcdbe070f6c06574942bef036ad828c4b06cdbc9ab31aa64146",
-      "releasedAt": "2026-12-11",
-      "notes": "The new Workbook: Writer and Generator tabs, answer-key grids and plain pages. Needs BookFormatter Pro 1.4.0.",
+      "size": 110104,
+      "sha256": "f6b873deac04c7e2432a35219bf7de86ec7c6fb443c694f10938e416453f4643",
+      "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/image-prompt-queue-v1.1.13/image-prompt-queue-1.1.13.bfpk",
+      "contentHash": "e33b4090a4b29d93713f7f64f29da7e20fe4c0be1faf93f0385b6048d52ed356",
+      "releasedAt": "2026-12-19",
+      "notes": "Kimi opens its international site.",
       "history": [
+        {
+          "version": "1.1.13",
+          "sha256": "f6b873deac04c7e2432a35219bf7de86ec7c6fb443c694f10938e416453f4643",
+          "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/image-prompt-queue-v1.1.13/image-prompt-queue-1.1.13.bfpk",
+          "releasedAt": "2026-12-19",
+          "notes": "Kimi opens its international site."
+        },
         {
           "version": "1.1.12",
           "sha256": "52a1c4a6b1d2de636be56b9fcc18761cdc3313e40d3f21fd829a38caf9181613",
@@ -1493,6 +1500,6 @@
       }
     ]
   },
-  "generatedAt": "2026-12-19T12:41:43.545Z",
+  "generatedAt": "2026-12-19T12:41:43.838Z",
   "repo": "thokerunga123-wq/bookformatterpro-plugins"
 }
