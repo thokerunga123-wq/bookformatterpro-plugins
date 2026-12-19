@@ -558,16 +558,23 @@
     "fiction-writer": {
       "name": "Fiction Writer",
       "description": "Writes fiction chapter by chapter.",
-      "version": "1.1.5",
-      "minAppVersion": "1.0.0",
+      "version": "1.1.6",
+      "minAppVersion": "1.4.5",
       "entry": "src/fiction-writer/index.html",
-      "size": 206514,
-      "sha256": "f964544e801b3a4dff2662965211da0eb80efb7e58b6d17f4509007530a5ed54",
-      "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/fiction-writer-v1.1.5/fiction-writer-1.1.5.bfpk",
-      "contentHash": "c2f6e42a98d61d8bf9d7d3493c4feedc98578a65d2d149e6fa5eb475e76542ce",
-      "releasedAt": "2026-12-11",
-      "notes": "Rebuilt with BookFormatter Pro 1.4.0 (shared code update).",
+      "size": 206617,
+      "sha256": "11dba5f92ea30ffaee5ea62b8bce87c0acafbf8df674e10f8383c9b55a07e347",
+      "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/fiction-writer-v1.1.6/fiction-writer-1.1.6.bfpk",
+      "contentHash": "84d18928e0bc6a95672dc2c8948c6f7ee7491f31e1f754490469718ecb901f27",
+      "releasedAt": "2026-12-19",
+      "notes": "Perplexity replaces Meta AI. Kimi opens its international site.",
       "history": [
+        {
+          "version": "1.1.6",
+          "sha256": "11dba5f92ea30ffaee5ea62b8bce87c0acafbf8df674e10f8383c9b55a07e347",
+          "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/fiction-writer-v1.1.6/fiction-writer-1.1.6.bfpk",
+          "releasedAt": "2026-12-19",
+          "notes": "Perplexity replaces Meta AI. Kimi opens its international site."
+        },
         {
           "version": "1.1.5",
           "sha256": "f964544e801b3a4dff2662965211da0eb80efb7e58b6d17f4509007530a5ed54",
@@ -1472,6 +1479,6 @@
       }
     ]
   },
-  "generatedAt": "2026-12-19T12:41:42.609Z",
+  "generatedAt": "2026-12-19T12:41:42.901Z",
   "repo": "thokerunga123-wq/bookformatterpro-plugins"
 }

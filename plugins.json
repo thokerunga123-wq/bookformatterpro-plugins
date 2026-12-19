@@ -396,9 +396,14 @@
       "name": "Fiction Writer",
       "entry": "src/fiction-writer/index.html",
       "description": "Writes fiction chapter by chapter.",
-      "version": "1.1.5",
+      "version": "1.1.6",
       "minAppVersion": "1.4.5",
       "changelog": [
+        {
+          "version": "1.1.6",
+          "date": "2026-12-19",
+          "notes": "Perplexity replaces Meta AI. Kimi opens its international site."
+        },
         {
           "version": "1.1.5",
           "date": "2026-12-11",
