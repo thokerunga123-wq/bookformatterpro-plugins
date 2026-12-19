@@ -901,9 +901,14 @@
       "name": "A+ Content",
       "entry": "src/aplus-content/index.html",
       "description": "Designs Amazon A+ Content images for books.",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "minAppVersion": "1.4.5",
       "changelog": [
+        {
+          "version": "1.1.1",
+          "date": "2026-12-19",
+          "notes": "Images are stored more reliably, so large photos no longer fill up storage."
+        },
         {
           "version": "1.1.0",
           "date": "2026-12-16",

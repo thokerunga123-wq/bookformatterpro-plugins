@@ -1273,16 +1273,23 @@
     "aplus-content": {
       "name": "A+ Content",
       "description": "Designs Amazon A+ Content images for books.",
-      "version": "1.1.0",
-      "minAppVersion": "1.4.4",
+      "version": "1.1.1",
+      "minAppVersion": "1.4.5",
       "entry": "src/aplus-content/index.html",
-      "size": 87467,
-      "sha256": "adb9561fff90153ea619fd7d5b6d30ce96422cec6ffc319f78fb88d9a25fe655",
-      "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/aplus-content-v1.1.0/aplus-content-1.1.0.bfpk",
-      "contentHash": "6b0db30e33c7c6d2f7f28fd50e11a50dc493154e05ca2f83694e889f4abfb368",
-      "releasedAt": "2026-12-16",
-      "notes": "First release: A+ Content designs Amazon A+ images for books from your front cover and inside photos, with per-image book visuals, ChatGPT/Gemini Send and Exec steps, and export at Amazon's exact sizes.",
+      "size": 88922,
+      "sha256": "ad1ca0c9c355cadae73a0a4d8a3ba9ad74c6f4c28ac8c58141dad0512f689fa5",
+      "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/aplus-content-v1.1.1/aplus-content-1.1.1.bfpk",
+      "contentHash": "2117f67ed80aff6290f3ec5ef48d48aa7fd94328dbefa4b1293c486cc2cdff6b",
+      "releasedAt": "2026-12-19",
+      "notes": "Images are stored more reliably, so large photos no longer fill up storage.",
       "history": [
+        {
+          "version": "1.1.1",
+          "sha256": "ad1ca0c9c355cadae73a0a4d8a3ba9ad74c6f4c28ac8c58141dad0512f689fa5",
+          "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/aplus-content-v1.1.1/aplus-content-1.1.1.bfpk",
+          "releasedAt": "2026-12-19",
+          "notes": "Images are stored more reliably, so large photos no longer fill up storage."
+        },
         {
           "version": "1.1.0",
           "sha256": "adb9561fff90153ea619fd7d5b6d30ce96422cec6ffc319f78fb88d9a25fe655",
@@ -1500,6 +1507,6 @@
       }
     ]
   },
-  "generatedAt": "2026-12-19T12:41:43.838Z",
+  "generatedAt": "2026-12-19T12:41:44.117Z",
   "repo": "thokerunga123-wq/bookformatterpro-plugins"
 }
