@@ -622,16 +622,23 @@
     "response-collector": {
       "name": "Response Collector",
       "description": "Collects AI chat responses into a manuscript.",
-      "version": "2.0.15",
-      "minAppVersion": "1.4.0",
+      "version": "2.0.16",
+      "minAppVersion": "1.4.5",
       "entry": "src/response-collector/index.html",
-      "size": 12744430,
-      "sha256": "9fba286bd0e200ca4b163f54a1d17013f803f6ba53e7862e917709c58b085a55",
-      "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/response-collector-v2.0.15/response-collector-2.0.15.bfpk",
-      "contentHash": "60a34f2448cb3918d513808aea27da0ae26b9acf36264f503689807de87b8a45",
-      "releasedAt": "2026-12-15",
-      "notes": "Cookbook improvements and title font updates.",
+      "size": 12869928,
+      "sha256": "b4d8887720c6ddde303ef993e25e71f7b0c1f109823cba74f86ee8b190c4d940",
+      "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/response-collector-v2.0.16/response-collector-2.0.16.bfpk",
+      "contentHash": "f48ac5755fc196e21da7ae749b4542f36eef9c5045fa47d1dde4a296f7f5f0a0",
+      "releasedAt": "2026-12-19",
+      "notes": "Downloads that fail now say why (antivirus, Controlled folder access, full disk, long path, file in use) and no longer show a false Saved. Cookbook preview: Grow to fill and a Word-style Edit Text editor.",
       "history": [
+        {
+          "version": "2.0.16",
+          "sha256": "b4d8887720c6ddde303ef993e25e71f7b0c1f109823cba74f86ee8b190c4d940",
+          "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/response-collector-v2.0.16/response-collector-2.0.16.bfpk",
+          "releasedAt": "2026-12-19",
+          "notes": "Downloads that fail now say why (antivirus, Controlled folder access, full disk, long path, file in use) and no longer show a false Saved. Cookbook preview: Grow to fill and a Word-style Edit Text editor."
+        },
         {
           "version": "2.0.15",
           "sha256": "9fba286bd0e200ca4b163f54a1d17013f803f6ba53e7862e917709c58b085a55",
@@ -1458,6 +1465,6 @@
       }
     ]
   },
-  "generatedAt": "2026-12-19T12:41:40.040Z",
+  "generatedAt": "2026-12-19T12:41:41.864Z",
   "repo": "thokerunga123-wq/bookformatterpro-plugins"
 }

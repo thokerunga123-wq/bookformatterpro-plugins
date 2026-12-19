@@ -441,9 +441,14 @@
       "name": "Response Collector",
       "entry": "src/response-collector/index.html",
       "description": "Collects AI chat responses into a manuscript.",
-      "version": "2.0.15",
+      "version": "2.0.16",
       "minAppVersion": "1.4.5",
       "changelog": [
+        {
+          "version": "2.0.16",
+          "date": "2026-12-19",
+          "notes": "Downloads that fail now say why (antivirus, Controlled folder access, full disk, long path, file in use) and no longer show a false Saved. Cookbook preview: Grow to fill and a Word-style Edit Text editor."
+        },
         {
           "version": "2.0.15",
           "date": "2026-12-15",
