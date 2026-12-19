@@ -1302,13 +1302,20 @@
   },
   "app": {
     "name": "BookFormatter Pro",
-    "version": "1.4.5",
-    "size": 31164904,
-    "sha256": "0871a087023483c05475d61934568e330b43172e9cb90ba8e0bce645711600e6",
-    "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/app-v1.4.5/BookFormatterPro-1.4.5-setup.exe",
+    "version": "1.4.6",
+    "size": 31606254,
+    "sha256": "a30e20850b12610fd22c0bd79b9714c068a998738d171597d756baf1243d2afd",
+    "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/app-v1.4.6/BookFormatterPro-1.4.6-setup.exe",
     "releasedAt": "2026-12-19",
-    "notes": "App 1.4.5: redesigned Settings and Plugin updates windows. Downloads that fail now explain why (antivirus, Controlled folder access, full disk, long path) instead of showing a false Saved. Perplexity replaces Meta AI and Kimi opens its international site. Includes Tube2Book (transcripts straight from a YouTube link, one or several videos, right-click Copy video link, no more freezing), Topic Ideas with Amazon-confirmed book keywords and a new layout, and Cookbook preview Grow to fill with a Word-style Edit Text editor.",
+    "notes": "New license screen. Move your license to a new computer yourself if your old one is lost or broken. Stronger protection against license sharing.",
     "history": [
+      {
+        "version": "1.4.6",
+        "sha256": "a30e20850b12610fd22c0bd79b9714c068a998738d171597d756baf1243d2afd",
+        "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/app-v1.4.6/BookFormatterPro-1.4.6-setup.exe",
+        "releasedAt": "2026-12-19",
+        "notes": "New license screen. Move your license to a new computer yourself if your old one is lost or broken. Stronger protection against license sharing."
+      },
       {
         "version": "1.4.5",
         "sha256": "0871a087023483c05475d61934568e330b43172e9cb90ba8e0bce645711600e6",
@@ -1514,6 +1521,6 @@
       }
     ]
   },
-  "generatedAt": "2026-12-19T12:41:49.362Z",
+  "generatedAt": "2026-12-19T15:01:30.696Z",
   "repo": "thokerunga123-wq/bookformatterpro-plugins"
 }
