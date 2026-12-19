@@ -31,9 +31,14 @@
       "name": "Book Formatter Pro",
       "entry": "src/book-formatter-pro/sidepanel/sidepanel.html",
       "description": "Formats manuscripts into print-ready books.",
-      "version": "1.1.14",
-      "minAppVersion": "1.0.0",
+      "version": "1.1.15",
+      "minAppVersion": "1.4.5",
       "changelog": [
+        {
+          "version": "1.1.15",
+          "date": "2026-12-19",
+          "notes": "Tube2Book redesign: get transcripts straight from a YouTube link, choose one video or several, steps in collapsible sections, better prompts, auto-paste no longer freezes, and right-click Copy video link. Perplexity replaces Meta AI. Kimi opens its international site."
+        },
         {
           "version": "1.1.14",
           "date": "2026-12-15",
@@ -207,7 +212,7 @@
       "entry": "src/recipe-formatter-pro/sidepanel/sidepanel.html",
       "description": "Formats recipes and cookbooks.",
       "version": "1.1.8",
-      "minAppVersion": "1.0.0",
+      "minAppVersion": "1.4.5",
       "changelog": [
         {
           "version": "1.1.8",
@@ -332,7 +337,7 @@
       "entry": "src/outline-book-writer/index.html",
       "description": "Writes non-fiction books from an outline.",
       "version": "1.1.8",
-      "minAppVersion": "1.0.0",
+      "minAppVersion": "1.4.5",
       "changelog": [
         {
           "version": "1.1.8",
@@ -392,7 +397,7 @@
       "entry": "src/fiction-writer/index.html",
       "description": "Writes fiction chapter by chapter.",
       "version": "1.1.5",
-      "minAppVersion": "1.0.0",
+      "minAppVersion": "1.4.5",
       "changelog": [
         {
           "version": "1.1.5",
@@ -437,7 +442,7 @@
       "entry": "src/response-collector/index.html",
       "description": "Collects AI chat responses into a manuscript.",
       "version": "2.0.15",
-      "minAppVersion": "1.4.0",
+      "minAppVersion": "1.4.5",
       "changelog": [
         {
           "version": "2.0.15",
@@ -662,7 +667,7 @@
       "entry": "src/image-prompt-queue/sidepanel/sidepanel.html",
       "description": "Prompt writer, page generator and KDP multi-page canvas.",
       "version": "1.1.12",
-      "minAppVersion": "1.4.0",
+      "minAppVersion": "1.4.5",
       "changelog": [
         {
           "version": "1.1.12",
@@ -802,7 +807,7 @@
       "entry": "src/book-topic-ideas/index.html",
       "description": "Book topic research.",
       "version": "1.1.2",
-      "minAppVersion": "1.0.0",
+      "minAppVersion": "1.4.5",
       "changelog": [
         {
           "version": "1.1.2",
@@ -867,7 +872,7 @@
       "entry": "src/aplus-content/index.html",
       "description": "Designs Amazon A+ Content images for books.",
       "version": "1.1.0",
-      "minAppVersion": "1.4.4",
+      "minAppVersion": "1.4.5",
       "changelog": [
         {
           "version": "1.1.0",

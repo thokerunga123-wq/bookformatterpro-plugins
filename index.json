@@ -40,16 +40,23 @@
     "book-formatter-pro": {
       "name": "Book Formatter Pro",
       "description": "Formats manuscripts into print-ready books.",
-      "version": "1.1.14",
-      "minAppVersion": "1.0.0",
+      "version": "1.1.15",
+      "minAppVersion": "1.4.5",
       "entry": "src/book-formatter-pro/sidepanel/sidepanel.html",
-      "size": 13318734,
-      "sha256": "d8d02f62066a8662d0664f5969eda74480045a0b352ece6cd9f73d85f1053871",
-      "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/book-formatter-pro-v1.1.14/book-formatter-pro-1.1.14.bfpk",
-      "contentHash": "b012dd58456fddb2005bf9d407fb9e771f160ee5f2bedbca14155537c8493600",
-      "releasedAt": "2026-12-15",
-      "notes": "Cookbook layout improvements.",
+      "size": 13338405,
+      "sha256": "94324352ec70220a353deb79b2a74bcf9b7781ebbbed5e07886bccda84f43f86",
+      "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/book-formatter-pro-v1.1.15/book-formatter-pro-1.1.15.bfpk",
+      "contentHash": "972c92c89ad39608e22bbac2983cd4f756e3a55a0db9a6b15ea14b73641ddf46",
+      "releasedAt": "2026-12-19",
+      "notes": "Tube2Book redesign: get transcripts straight from a YouTube link, choose one video or several, steps in collapsible sections, better prompts, auto-paste no longer freezes, and right-click Copy video link. Perplexity replaces Meta AI. Kimi opens its international site.",
       "history": [
+        {
+          "version": "1.1.15",
+          "sha256": "94324352ec70220a353deb79b2a74bcf9b7781ebbbed5e07886bccda84f43f86",
+          "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/book-formatter-pro-v1.1.15/book-formatter-pro-1.1.15.bfpk",
+          "releasedAt": "2026-12-19",
+          "notes": "Tube2Book redesign: get transcripts straight from a YouTube link, choose one video or several, steps in collapsible sections, better prompts, auto-paste no longer freezes, and right-click Copy video link. Perplexity replaces Meta AI. Kimi opens its international site."
+        },
         {
           "version": "1.1.14",
           "sha256": "d8d02f62066a8662d0664f5969eda74480045a0b352ece6cd9f73d85f1053871",
@@ -1451,6 +1458,6 @@
       }
     ]
   },
-  "generatedAt": "2026-12-16T11:18:38.751Z",
+  "generatedAt": "2026-12-19T12:41:40.040Z",
   "repo": "thokerunga123-wq/bookformatterpro-plugins"
 }
