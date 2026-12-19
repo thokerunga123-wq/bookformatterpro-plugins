@@ -1302,13 +1302,20 @@
   },
   "app": {
     "name": "BookFormatter Pro",
-    "version": "1.4.4",
-    "size": 31549168,
-    "sha256": "1e9bdb6c0da7407b4fd4d7a579fe1f157cb9beeafcb93eb4270494599a45437a",
-    "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/app-v1.4.4/BookFormatterPro-1.4.4-setup.exe",
-    "releasedAt": "2026-12-16",
-    "notes": "App 1.4.4: new A+ Content plugin in the dock - design Amazon A+ images for your book from your front cover and inside photos (front cover, interior mockup, 3D mockup or no book per image), send them to ChatGPT or Gemini step by step, and export every image at Amazon's exact size. Includes Cookbook updates: chapters always start with their heading, shorter paragraphs, one first-person and three third-person voices, a factual Introduction with no stories, and the author is never mentioned in the book.",
+    "version": "1.4.5",
+    "size": 31164904,
+    "sha256": "0871a087023483c05475d61934568e330b43172e9cb90ba8e0bce645711600e6",
+    "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/app-v1.4.5/BookFormatterPro-1.4.5-setup.exe",
+    "releasedAt": "2026-12-19",
+    "notes": "App 1.4.5: redesigned Settings and Plugin updates windows. Downloads that fail now explain why (antivirus, Controlled folder access, full disk, long path) instead of showing a false Saved. Perplexity replaces Meta AI and Kimi opens its international site. Includes Tube2Book (transcripts straight from a YouTube link, one or several videos, right-click Copy video link, no more freezing), Topic Ideas with Amazon-confirmed book keywords and a new layout, and Cookbook preview Grow to fill with a Word-style Edit Text editor.",
     "history": [
+      {
+        "version": "1.4.5",
+        "sha256": "0871a087023483c05475d61934568e330b43172e9cb90ba8e0bce645711600e6",
+        "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/app-v1.4.5/BookFormatterPro-1.4.5-setup.exe",
+        "releasedAt": "2026-12-19",
+        "notes": "App 1.4.5: redesigned Settings and Plugin updates windows. Downloads that fail now explain why (antivirus, Controlled folder access, full disk, long path) instead of showing a false Saved. Perplexity replaces Meta AI and Kimi opens its international site. Includes Tube2Book (transcripts straight from a YouTube link, one or several videos, right-click Copy video link, no more freezing), Topic Ideas with Amazon-confirmed book keywords and a new layout, and Cookbook preview Grow to fill with a Word-style Edit Text editor."
+      },
       {
         "version": "1.4.4",
         "sha256": "1e9bdb6c0da7407b4fd4d7a579fe1f157cb9beeafcb93eb4270494599a45437a",
@@ -1507,6 +1514,6 @@
       }
     ]
   },
-  "generatedAt": "2026-12-19T12:41:44.117Z",
+  "generatedAt": "2026-12-19T12:41:49.362Z",
   "repo": "thokerunga123-wq/bookformatterpro-plugins"
 }
