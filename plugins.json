@@ -456,9 +456,14 @@
       "name": "Response Collector",
       "entry": "src/response-collector/index.html",
       "description": "Collects AI chat responses into a manuscript.",
-      "version": "2.0.16",
+      "version": "2.0.17",
       "minAppVersion": "1.4.5",
       "changelog": [
+        {
+          "version": "2.0.17",
+          "date": "2026-12-21",
+          "notes": "Novel formatter: a long table of contents now continues onto as many pages as needed, with correct page numbers (before, it could stop part-way, e.g. at Chapter Fifteen on a 30-chapter book)."
+        },
         {
           "version": "2.0.16",
           "date": "2026-12-19",

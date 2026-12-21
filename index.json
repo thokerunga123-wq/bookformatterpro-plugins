@@ -643,16 +643,23 @@
     "response-collector": {
       "name": "Response Collector",
       "description": "Collects AI chat responses into a manuscript.",
-      "version": "2.0.16",
+      "version": "2.0.17",
       "minAppVersion": "1.4.5",
       "entry": "src/response-collector/index.html",
-      "size": 12869928,
-      "sha256": "b4d8887720c6ddde303ef993e25e71f7b0c1f109823cba74f86ee8b190c4d940",
-      "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/response-collector-v2.0.16/response-collector-2.0.16.bfpk",
-      "contentHash": "f48ac5755fc196e21da7ae749b4542f36eef9c5045fa47d1dde4a296f7f5f0a0",
-      "releasedAt": "2026-12-19",
-      "notes": "Downloads that fail now say why (antivirus, Controlled folder access, full disk, long path, file in use) and no longer show a false Saved. Cookbook preview: Grow to fill and a Word-style Edit Text editor.",
+      "size": 12874502,
+      "sha256": "a9de9e46ec81c120d983d5b5a70bcb323ebf55a450e0880b0f16b4985d1a6216",
+      "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/response-collector-v2.0.17/response-collector-2.0.17.bfpk",
+      "contentHash": "c9b59b38ab8baac233710238567f50d494f8689712adeced26a2ad49c4e67352",
+      "releasedAt": "2026-12-21",
+      "notes": "Novel formatter: a long table of contents now continues onto as many pages as needed, with correct page numbers (before, it could stop part-way, e.g. at Chapter Fifteen on a 30-chapter book).",
       "history": [
+        {
+          "version": "2.0.17",
+          "sha256": "a9de9e46ec81c120d983d5b5a70bcb323ebf55a450e0880b0f16b4985d1a6216",
+          "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/response-collector-v2.0.17/response-collector-2.0.17.bfpk",
+          "releasedAt": "2026-12-21",
+          "notes": "Novel formatter: a long table of contents now continues onto as many pages as needed, with correct page numbers (before, it could stop part-way, e.g. at Chapter Fifteen on a 30-chapter book)."
+        },
         {
           "version": "2.0.16",
           "sha256": "b4d8887720c6ddde303ef993e25e71f7b0c1f109823cba74f86ee8b190c4d940",
@@ -1521,6 +1528,6 @@
       }
     ]
   },
-  "generatedAt": "2026-12-19T15:01:30.696Z",
+  "generatedAt": "2026-12-21T08:35:59.844Z",
   "repo": "thokerunga123-wq/bookformatterpro-plugins"
 }
