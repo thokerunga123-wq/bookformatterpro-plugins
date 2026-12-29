@@ -1330,13 +1330,20 @@
   },
   "app": {
     "name": "BookFormatter Pro",
-    "version": "1.4.6",
-    "size": 31606254,
-    "sha256": "a30e20850b12610fd22c0bd79b9714c068a998738d171597d756baf1243d2afd",
-    "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/app-v1.4.6/BookFormatterPro-1.4.6-setup.exe",
-    "releasedAt": "2026-12-19",
-    "notes": "New license screen. Move your license to a new computer yourself if your old one is lost or broken. Stronger protection against license sharing.",
+    "version": "1.4.7",
+    "size": 33022939,
+    "sha256": "4787dd57da23426c981f156f6718c826f94a7f031d0226bd5c785d8a20ed7245",
+    "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/app-v1.4.7/BookFormatterPro-1.4.7-setup.exe",
+    "releasedAt": "2026-12-29",
+    "notes": "App 1.4.7: new 2-Column Cookbook in Response Collector (More menu). Lay out recipes flowing, 2 per page or 4 per page with automatic fitting, lined or bordered Notes areas, 8 designs with their own fonts, colours and chapter opener pages, PDF and Word export, KDP margins, tables kept in the column and image frames in 8 shapes. Contents and title pages are always readable.",
     "history": [
+      {
+        "version": "1.4.7",
+        "sha256": "4787dd57da23426c981f156f6718c826f94a7f031d0226bd5c785d8a20ed7245",
+        "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/app-v1.4.7/BookFormatterPro-1.4.7-setup.exe",
+        "releasedAt": "2026-12-29",
+        "notes": "App 1.4.7: new 2-Column Cookbook in Response Collector (More menu). Lay out recipes flowing, 2 per page or 4 per page with automatic fitting, lined or bordered Notes areas, 8 designs with their own fonts, colours and chapter opener pages, PDF and Word export, KDP margins, tables kept in the column and image frames in 8 shapes. Contents and title pages are always readable."
+      },
       {
         "version": "1.4.6",
         "sha256": "a30e20850b12610fd22c0bd79b9714c068a998738d171597d756baf1243d2afd",
@@ -1549,6 +1556,6 @@
       }
     ]
   },
-  "generatedAt": "2026-12-29T10:24:45.282Z",
+  "generatedAt": "2026-12-29T10:24:53.559Z",
   "repo": "thokerunga123-wq/bookformatterpro-plugins"
 }
