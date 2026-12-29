@@ -456,9 +456,14 @@
       "name": "Response Collector",
       "entry": "src/response-collector/index.html",
       "description": "Collects AI chat responses into a manuscript.",
-      "version": "2.0.17",
+      "version": "2.0.18",
       "minAppVersion": "1.4.5",
       "changelog": [
+        {
+          "version": "2.0.18",
+          "date": "2026-12-29",
+          "notes": "2-Column Cookbook: 2 or 4 recipes per page with automatic fitting, lined or bordered Notes areas, 8 redesigned looks with their own fonts and chapter opener pages, framed recipe lists, readable contents and title pages in every design, tables kept in the column and image frames in 8 shapes."
+        },
         {
           "version": "2.0.17",
           "date": "2026-12-21",

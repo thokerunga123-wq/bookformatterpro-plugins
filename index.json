@@ -643,16 +643,23 @@
     "response-collector": {
       "name": "Response Collector",
       "description": "Collects AI chat responses into a manuscript.",
-      "version": "2.0.17",
+      "version": "2.0.18",
       "minAppVersion": "1.4.5",
       "entry": "src/response-collector/index.html",
-      "size": 12874502,
-      "sha256": "a9de9e46ec81c120d983d5b5a70bcb323ebf55a450e0880b0f16b4985d1a6216",
-      "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/response-collector-v2.0.17/response-collector-2.0.17.bfpk",
-      "contentHash": "c9b59b38ab8baac233710238567f50d494f8689712adeced26a2ad49c4e67352",
-      "releasedAt": "2026-12-21",
-      "notes": "Novel formatter: a long table of contents now continues onto as many pages as needed, with correct page numbers (before, it could stop part-way, e.g. at Chapter Fifteen on a 30-chapter book).",
+      "size": 14510039,
+      "sha256": "450fe50118bf6131d7b4de34a416d528904b75a398ca95ac382a44b82d87d5d8",
+      "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/response-collector-v2.0.18/response-collector-2.0.18.bfpk",
+      "contentHash": "62e2b69b32887c2c61974c28338e4cefc5aa1972d0e8d1652bade65ac7581462",
+      "releasedAt": "2026-12-29",
+      "notes": "2-Column Cookbook: 2 or 4 recipes per page with automatic fitting, lined or bordered Notes areas, 8 redesigned looks with their own fonts and chapter opener pages, framed recipe lists, readable contents and title pages in every design, tables kept in the column and image frames in 8 shapes.",
       "history": [
+        {
+          "version": "2.0.18",
+          "sha256": "450fe50118bf6131d7b4de34a416d528904b75a398ca95ac382a44b82d87d5d8",
+          "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/response-collector-v2.0.18/response-collector-2.0.18.bfpk",
+          "releasedAt": "2026-12-29",
+          "notes": "2-Column Cookbook: 2 or 4 recipes per page with automatic fitting, lined or bordered Notes areas, 8 redesigned looks with their own fonts and chapter opener pages, framed recipe lists, readable contents and title pages in every design, tables kept in the column and image frames in 8 shapes."
+        },
         {
           "version": "2.0.17",
           "sha256": "a9de9e46ec81c120d983d5b5a70bcb323ebf55a450e0880b0f16b4985d1a6216",
@@ -1528,6 +1535,6 @@
       }
     ]
   },
-  "generatedAt": "2026-12-21T08:35:59.844Z",
+  "generatedAt": "2026-12-29T10:24:26.229Z",
   "repo": "thokerunga123-wq/bookformatterpro-plugins"
 }
