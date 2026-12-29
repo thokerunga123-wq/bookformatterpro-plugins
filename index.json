@@ -295,16 +295,23 @@
     "recipe-formatter-pro": {
       "name": "Recipe Formatter Pro",
       "description": "Formats recipes and cookbooks.",
-      "version": "1.1.9",
+      "version": "1.1.10",
       "minAppVersion": "1.4.5",
       "entry": "src/recipe-formatter-pro/sidepanel/sidepanel.html",
-      "size": 571584,
-      "sha256": "420110cb98b47eabd63bcd0cb50e6bd58cea9733e8bc8b04f7545feb4990ad5d",
-      "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/recipe-formatter-pro-v1.1.9/recipe-formatter-pro-1.1.9.bfpk",
-      "contentHash": "c9e12d34cb67e3ac92fab4623e168aaf4e126a450dce37da968e3a47c74447dc",
-      "releasedAt": "2026-12-19",
-      "notes": "Perplexity replaces Meta AI.",
+      "size": 611743,
+      "sha256": "d8d0f926fa72de523d682bacba1c5d78cdf2bdae325031597c997c22470a231e",
+      "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/recipe-formatter-pro-v1.1.10/recipe-formatter-pro-1.1.10.bfpk",
+      "contentHash": "c78569ab7a6ff4cbd6edb89b10ac6fda747ea2702e78349069c6786804730f25",
+      "releasedAt": "2026-12-29",
+      "notes": "2-Column Cookbook: 2 or 4 recipes per page with automatic fitting, lined or bordered Notes areas, 8 redesigned looks with their own fonts and chapter opener pages, framed recipe lists, readable contents and title pages in every design, tables kept in the column and image frames in 8 shapes.",
       "history": [
+        {
+          "version": "1.1.10",
+          "sha256": "d8d0f926fa72de523d682bacba1c5d78cdf2bdae325031597c997c22470a231e",
+          "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/recipe-formatter-pro-v1.1.10/recipe-formatter-pro-1.1.10.bfpk",
+          "releasedAt": "2026-12-29",
+          "notes": "2-Column Cookbook: 2 or 4 recipes per page with automatic fitting, lined or bordered Notes areas, 8 redesigned looks with their own fonts and chapter opener pages, framed recipe lists, readable contents and title pages in every design, tables kept in the column and image frames in 8 shapes."
+        },
         {
           "version": "1.1.9",
           "sha256": "420110cb98b47eabd63bcd0cb50e6bd58cea9733e8bc8b04f7545feb4990ad5d",
@@ -1535,6 +1542,6 @@
       }
     ]
   },
-  "generatedAt": "2026-12-29T10:24:26.229Z",
+  "generatedAt": "2026-12-29T10:24:27.817Z",
   "repo": "thokerunga123-wq/bookformatterpro-plugins"
 }
