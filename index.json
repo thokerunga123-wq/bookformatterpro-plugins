@@ -40,16 +40,23 @@
     "book-formatter-pro": {
       "name": "Book Formatter Pro",
       "description": "Formats manuscripts into print-ready books.",
-      "version": "1.1.15",
+      "version": "1.1.16",
       "minAppVersion": "1.4.5",
       "entry": "src/book-formatter-pro/sidepanel/sidepanel.html",
-      "size": 13338405,
-      "sha256": "94324352ec70220a353deb79b2a74bcf9b7781ebbbed5e07886bccda84f43f86",
-      "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/book-formatter-pro-v1.1.15/book-formatter-pro-1.1.15.bfpk",
-      "contentHash": "972c92c89ad39608e22bbac2983cd4f756e3a55a0db9a6b15ea14b73641ddf46",
-      "releasedAt": "2026-12-19",
-      "notes": "Tube2Book redesign: get transcripts straight from a YouTube link, choose one video or several, steps in collapsible sections, better prompts, auto-paste no longer freezes, and right-click Copy video link. Perplexity replaces Meta AI. Kimi opens its international site.",
+      "size": 13355579,
+      "sha256": "1d1ddf80319c8f6eef813930571a932b434dc4373d49d5077936b069e2fd797d",
+      "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/book-formatter-pro-v1.1.16/book-formatter-pro-1.1.16.bfpk",
+      "contentHash": "c82d8a118296e44d7ee56cd1adeb646dd35c548554e4b9af99a757a4edb028b6",
+      "releasedAt": "2026-12-29",
+      "notes": "Preview engine support for the new 2-Column Cookbook layouts (2 and 4 recipes per page) and readable heading colours on contents and title pages.",
       "history": [
+        {
+          "version": "1.1.16",
+          "sha256": "1d1ddf80319c8f6eef813930571a932b434dc4373d49d5077936b069e2fd797d",
+          "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/book-formatter-pro-v1.1.16/book-formatter-pro-1.1.16.bfpk",
+          "releasedAt": "2026-12-29",
+          "notes": "Preview engine support for the new 2-Column Cookbook layouts (2 and 4 recipes per page) and readable heading colours on contents and title pages."
+        },
         {
           "version": "1.1.15",
           "sha256": "94324352ec70220a353deb79b2a74bcf9b7781ebbbed5e07886bccda84f43f86",
@@ -1542,6 +1549,6 @@
       }
     ]
   },
-  "generatedAt": "2026-12-29T10:24:27.817Z",
+  "generatedAt": "2026-12-29T10:24:45.282Z",
   "repo": "thokerunga123-wq/bookformatterpro-plugins"
 }

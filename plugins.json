@@ -31,9 +31,14 @@
       "name": "Book Formatter Pro",
       "entry": "src/book-formatter-pro/sidepanel/sidepanel.html",
       "description": "Formats manuscripts into print-ready books.",
-      "version": "1.1.15",
+      "version": "1.1.16",
       "minAppVersion": "1.4.5",
       "changelog": [
+        {
+          "version": "1.1.16",
+          "date": "2026-12-29",
+          "notes": "Preview engine support for the new 2-Column Cookbook layouts (2 and 4 recipes per page) and readable heading colours on contents and title pages."
+        },
         {
           "version": "1.1.15",
           "date": "2026-12-19",
