@@ -216,9 +216,14 @@
       "name": "Recipe Formatter Pro",
       "entry": "src/recipe-formatter-pro/sidepanel/sidepanel.html",
       "description": "Formats recipes and cookbooks.",
-      "version": "1.1.10",
+      "version": "1.1.11",
       "minAppVersion": "1.4.5",
       "changelog": [
+        {
+          "version": "1.1.11",
+          "date": "2026-12-29",
+          "notes": "2-Column Cookbook: the empty space at the end of chapters is now filled automatically with things made from your own book: a pull quote from the chapter, recipe lists (quick, for a crowd, lowest in carbs, highest in protein, under 300 calories, cook by ingredient), a pantry list, a spice cabinet, safe cooking and oven temperatures and kitchen conversions (only when your recipes need them), or Notes and Shopping List pages. Turn it off with Chapter ends: Leave empty."
+        },
         {
           "version": "1.1.10",
           "date": "2026-12-29",
