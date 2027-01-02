@@ -936,9 +936,14 @@
       "name": "A+ Content",
       "entry": "src/aplus-content/index.html",
       "description": "Designs Amazon A+ Content images for books.",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "minAppVersion": "1.4.5",
       "changelog": [
+        {
+          "version": "1.1.2",
+          "date": "2027-01-02",
+          "notes": "Step 6 buttons in numbered rows per image (Step 1 Send, Step 2 Copy Prompt, Step 3 Exec). Gemini is the default AI. Shorter notifications. All steps start collapsed."
+        },
         {
           "version": "1.1.1",
           "date": "2026-12-19",

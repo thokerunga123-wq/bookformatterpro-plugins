@@ -1322,16 +1322,23 @@
     "aplus-content": {
       "name": "A+ Content",
       "description": "Designs Amazon A+ Content images for books.",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "minAppVersion": "1.4.5",
       "entry": "src/aplus-content/index.html",
-      "size": 88922,
-      "sha256": "ad1ca0c9c355cadae73a0a4d8a3ba9ad74c6f4c28ac8c58141dad0512f689fa5",
-      "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/aplus-content-v1.1.1/aplus-content-1.1.1.bfpk",
-      "contentHash": "2117f67ed80aff6290f3ec5ef48d48aa7fd94328dbefa4b1293c486cc2cdff6b",
-      "releasedAt": "2026-12-19",
-      "notes": "Images are stored more reliably, so large photos no longer fill up storage.",
+      "size": 89162,
+      "sha256": "754a4899c822d70417421c4104245ec4b7774ecde4867e9d1dd25292bba67dec",
+      "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/aplus-content-v1.1.2/aplus-content-1.1.2.bfpk",
+      "contentHash": "198273a0683cdf42bc46e13054d776b8ff0852b72ea316f0006bab5b96627df5",
+      "releasedAt": "2027-01-02",
+      "notes": "Step 6 buttons in numbered rows per image (Step 1 Send, Step 2 Copy Prompt, Step 3 Exec). Gemini is the default AI. Shorter notifications. All steps start collapsed.",
       "history": [
+        {
+          "version": "1.1.2",
+          "sha256": "754a4899c822d70417421c4104245ec4b7774ecde4867e9d1dd25292bba67dec",
+          "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/aplus-content-v1.1.2/aplus-content-1.1.2.bfpk",
+          "releasedAt": "2027-01-02",
+          "notes": "Step 6 buttons in numbered rows per image (Step 1 Send, Step 2 Copy Prompt, Step 3 Exec). Gemini is the default AI. Shorter notifications. All steps start collapsed."
+        },
         {
           "version": "1.1.1",
           "sha256": "ad1ca0c9c355cadae73a0a4d8a3ba9ad74c6f4c28ac8c58141dad0512f689fa5",
@@ -1577,6 +1584,6 @@
       }
     ]
   },
-  "generatedAt": "2027-01-02T10:07:58.631Z",
+  "generatedAt": "2027-01-02T10:07:59.273Z",
   "repo": "thokerunga123-wq/bookformatterpro-plugins"
 }
