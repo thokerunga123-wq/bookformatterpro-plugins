@@ -491,9 +491,14 @@
       "name": "Response Collector",
       "entry": "src/response-collector/index.html",
       "description": "Collects AI chat responses into a manuscript.",
-      "version": "2.0.19",
+      "version": "2.0.20",
       "minAppVersion": "1.4.5",
       "changelog": [
+        {
+          "version": "2.0.20",
+          "date": "2027-01-02",
+          "notes": "2-Column Cookbook: 10 Table of Contents templates (Contents Design button), new page-number footers with lines and shapes per design, Notes lines fix for PDF, list and recipe-list fixes."
+        },
         {
           "version": "2.0.19",
           "date": "2026-12-29",
