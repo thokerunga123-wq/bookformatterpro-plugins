@@ -131,9 +131,14 @@
       "name": "Book Cover Pro",
       "entry": "src/book-cover/index.html",
       "description": "AI cover and mockup tools and the full-wrap KDP cover creator.",
-      "version": "1.3.0",
+      "version": "1.3.1",
       "minAppVersion": "1.0.0",
       "changelog": [
+        {
+          "version": "1.3.1",
+          "date": "2027-01-02",
+          "notes": "Match Sample Cover Design copies the sample's whole design (layout, fonts, colours, art style) with your book's own text and subject. Gemini is the default AI; Ideogram removed. Step 6 buttons in numbered rows (Step 1 Send, Step 2 Copy Prompt, Step 3 Exec). Shorter notifications. All steps start collapsed."
+        },
         {
           "version": "1.3.0",
           "date": "2026-12-11",
