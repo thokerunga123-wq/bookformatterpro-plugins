@@ -309,16 +309,23 @@
     "recipe-formatter-pro": {
       "name": "Recipe Formatter Pro",
       "description": "Formats recipes and cookbooks.",
-      "version": "1.1.11",
+      "version": "1.1.12",
       "minAppVersion": "1.4.5",
       "entry": "src/recipe-formatter-pro/sidepanel/sidepanel.html",
-      "size": 625535,
-      "sha256": "5560d0986ea70b4c8a9901aa0752360cf24b647844b6e992b5450b3f334c4c55",
-      "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/recipe-formatter-pro-v1.1.11/recipe-formatter-pro-1.1.11.bfpk",
-      "contentHash": "9317145cd86188817dc4eff3840c24111fdb45ef6ee820ba57cd8fdc49ff7c4d",
-      "releasedAt": "2026-12-29",
-      "notes": "2-Column Cookbook: the empty space at the end of chapters is now filled automatically with things made from your own book: a pull quote from the chapter, recipe lists (quick, for a crowd, lowest in carbs, highest in protein, under 300 calories, cook by ingredient), a pantry list, a spice cabinet, safe cooking and oven temperatures and kitchen conversions (only when your recipes need them), or Notes and Shopping List pages. Turn it off with Chapter ends: Leave empty.",
+      "size": 626848,
+      "sha256": "e41b3a2460164dffefc74c691d55b584941c9c8d47d8077197e776a417f1a2f1",
+      "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/recipe-formatter-pro-v1.1.12/recipe-formatter-pro-1.1.12.bfpk",
+      "contentHash": "fe9ee71c5f2f4ad2ab04f90778cc717f244cea1467d59d53a69e07d269a64af0",
+      "releasedAt": "2027-01-02",
+      "notes": "2-Column Cookbook: Notes lines print correctly in PDF, pantry ingredient names fixed, balanced lists in non-recipe chapters, wider recipe list on chapter openers. Write Your Cookbook steps start collapsed.",
       "history": [
+        {
+          "version": "1.1.12",
+          "sha256": "e41b3a2460164dffefc74c691d55b584941c9c8d47d8077197e776a417f1a2f1",
+          "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/recipe-formatter-pro-v1.1.12/recipe-formatter-pro-1.1.12.bfpk",
+          "releasedAt": "2027-01-02",
+          "notes": "2-Column Cookbook: Notes lines print correctly in PDF, pantry ingredient names fixed, balanced lists in non-recipe chapters, wider recipe list on chapter openers. Write Your Cookbook steps start collapsed."
+        },
         {
           "version": "1.1.11",
           "sha256": "5560d0986ea70b4c8a9901aa0752360cf24b647844b6e992b5450b3f334c4c55",
@@ -1584,6 +1591,6 @@
       }
     ]
   },
-  "generatedAt": "2027-01-02T10:07:59.273Z",
+  "generatedAt": "2027-01-02T10:07:59.695Z",
   "repo": "thokerunga123-wq/bookformatterpro-plugins"
 }
