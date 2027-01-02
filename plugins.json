@@ -31,9 +31,14 @@
       "name": "Book Formatter Pro",
       "entry": "src/book-formatter-pro/sidepanel/sidepanel.html",
       "description": "Formats manuscripts into print-ready books.",
-      "version": "1.1.16",
+      "version": "1.1.17",
       "minAppVersion": "1.4.5",
       "changelog": [
+        {
+          "version": "1.1.17",
+          "date": "2027-01-02",
+          "notes": "Tube2Book: all numbered steps start collapsed."
+        },
         {
           "version": "1.1.16",
           "date": "2026-12-29",

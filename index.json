@@ -40,16 +40,23 @@
     "book-formatter-pro": {
       "name": "Book Formatter Pro",
       "description": "Formats manuscripts into print-ready books.",
-      "version": "1.1.16",
+      "version": "1.1.17",
       "minAppVersion": "1.4.5",
       "entry": "src/book-formatter-pro/sidepanel/sidepanel.html",
-      "size": 13355579,
-      "sha256": "1d1ddf80319c8f6eef813930571a932b434dc4373d49d5077936b069e2fd797d",
-      "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/book-formatter-pro-v1.1.16/book-formatter-pro-1.1.16.bfpk",
-      "contentHash": "c82d8a118296e44d7ee56cd1adeb646dd35c548554e4b9af99a757a4edb028b6",
-      "releasedAt": "2026-12-29",
-      "notes": "Preview engine support for the new 2-Column Cookbook layouts (2 and 4 recipes per page) and readable heading colours on contents and title pages.",
+      "size": 13355835,
+      "sha256": "84370aeec4e05ef347dfbe14758f726b9b845260aa3c7f96f0bcc18e628ba019",
+      "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/book-formatter-pro-v1.1.17/book-formatter-pro-1.1.17.bfpk",
+      "contentHash": "25cf3050d428815938e0955903244cc0fdcbb250d514e7de264f0c59a0f06cf9",
+      "releasedAt": "2027-01-02",
+      "notes": "Tube2Book: all numbered steps start collapsed.",
       "history": [
+        {
+          "version": "1.1.17",
+          "sha256": "84370aeec4e05ef347dfbe14758f726b9b845260aa3c7f96f0bcc18e628ba019",
+          "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/book-formatter-pro-v1.1.17/book-formatter-pro-1.1.17.bfpk",
+          "releasedAt": "2027-01-02",
+          "notes": "Tube2Book: all numbered steps start collapsed."
+        },
         {
           "version": "1.1.16",
           "sha256": "1d1ddf80319c8f6eef813930571a932b434dc4373d49d5077936b069e2fd797d",
@@ -1598,6 +1605,6 @@
       }
     ]
   },
-  "generatedAt": "2027-01-02T10:08:00.131Z",
+  "generatedAt": "2027-01-02T10:08:01.767Z",
   "repo": "thokerunga123-wq/bookformatterpro-plugins"
 }
