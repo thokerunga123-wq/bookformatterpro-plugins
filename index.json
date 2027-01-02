@@ -515,16 +515,23 @@
     "outline-book-writer": {
       "name": "Outline Book Writer",
       "description": "Writes non-fiction books from an outline.",
-      "version": "1.1.9",
+      "version": "1.1.10",
       "minAppVersion": "1.4.5",
       "entry": "src/outline-book-writer/index.html",
-      "size": 207359,
-      "sha256": "d1d60e60e240682c471342122274720839ea8f387c513194944f1fa550636e4b",
-      "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/outline-book-writer-v1.1.9/outline-book-writer-1.1.9.bfpk",
-      "contentHash": "a5778a8959eaed5f510088eb713ba64e5cffe776386966afec2d99d739bf4456",
-      "releasedAt": "2026-12-19",
-      "notes": "Perplexity replaces Meta AI.",
+      "size": 207289,
+      "sha256": "3e5460aeeddf965f14de32383dcf2567bb0edc19b23c4812191e1ae715fcca78",
+      "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/outline-book-writer-v1.1.10/outline-book-writer-1.1.10.bfpk",
+      "contentHash": "cd9cba1c0d1d536f57673586263ad9b63774fdf44229abdb99d42be60e0b2c8f",
+      "releasedAt": "2027-01-02",
+      "notes": "All numbered steps start collapsed.",
       "history": [
+        {
+          "version": "1.1.10",
+          "sha256": "3e5460aeeddf965f14de32383dcf2567bb0edc19b23c4812191e1ae715fcca78",
+          "url": "https://github.com/thokerunga123-wq/bookformatterpro-plugins/releases/download/outline-book-writer-v1.1.10/outline-book-writer-1.1.10.bfpk",
+          "releasedAt": "2027-01-02",
+          "notes": "All numbered steps start collapsed."
+        },
         {
           "version": "1.1.9",
           "sha256": "d1d60e60e240682c471342122274720839ea8f387c513194944f1fa550636e4b",
@@ -1591,6 +1598,6 @@
       }
     ]
   },
-  "generatedAt": "2027-01-02T10:07:59.695Z",
+  "generatedAt": "2027-01-02T10:08:00.131Z",
   "repo": "thokerunga123-wq/bookformatterpro-plugins"
 }
